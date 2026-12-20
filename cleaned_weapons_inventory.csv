@@ -1,0 +1,1201 @@
+asset_id,sector,weapon_system,category,altitude_m,ambient_temp_c,rounds_fired,days_since_service,barrel_wear_pct,cold_battery_health_pct,moisture_exposure_hrs,service_status
+IND-ARM-1000,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,5008,-8.4,2940,130,40.1,69.7,133.7,Critical Maintenance
+IND-ARM-1001,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,3899,7.9,348,34,1.0,92.1,77.3,Operational
+IND-ARM-1002,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5572,-4.4,879,10,5.1,86.3,49.0,Operational
+IND-ARM-1003,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4552,1.0,372,150,13.9,78.0,37.2,Operational
+IND-ARM-1004,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4893,-16.2,1129,69,8.9,72.6,74.4,Operational
+IND-ARM-1005,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,3752,-0.4,2143,101,26.1,85.6,18.7,Operational
+IND-ARM-1006,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,2900,3.2,1247,230,22.1,64.1,120.6,Critical Maintenance
+IND-ARM-1007,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4310,-10.7,4963,185,57.2,63.1,25.0,Critical Maintenance
+IND-ARM-1008,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4581,-3.2,3495,189,53.0,70.2,16.9,Critical Maintenance
+IND-ARM-1009,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4511,-4.0,3363,141,40.9,74.7,91.3,Service Due
+IND-ARM-1010,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,6035,-15.0,1536,230,26.5,48.8,65.2,Critical Maintenance
+IND-ARM-1011,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,3688,-4.3,969,145,17.6,77.5,98.5,Operational
+IND-ARM-1012,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4141,-1.2,1354,145,17.3,78.2,25.4,Operational
+IND-ARM-1013,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,5198,-10.0,668,66,9.2,74.9,29.9,Operational
+IND-ARM-1014,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4777,-11.9,908,216,24.6,54.8,16.8,Critical Maintenance
+IND-ARM-1015,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4848,-1.6,1559,96,23.8,80.6,47.2,Operational
+IND-ARM-1016,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4144,-3.3,799,172,22.5,67.9,26.3,Service Due
+IND-ARM-1017,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4379,5.6,1008,82,17.0,88.5,35.6,Operational
+IND-ARM-1018,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,5382,-6.8,3435,41,33.6,80.2,60.6,Service Due
+IND-ARM-1019,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4690,-1.1,1816,54,28.8,92.4,33.0,Operational
+IND-ARM-1020,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5554,-7.1,417,158,13.7,69.3,50.9,Operational
+IND-ARM-1021,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,3368,11.2,481,71,7.4,97.5,32.0,Operational
+IND-ARM-1022,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,3963,8.9,1964,92,24.8,80.1,42.4,Operational
+IND-ARM-1023,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,5564,-21.3,956,128,14.0,49.2,32.3,Operational
+IND-ARM-1024,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4779,-18.4,920,207,25.6,51.7,63.9,Service Due
+IND-ARM-1025,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,3746,6.4,3087,84,31.5,87.0,26.8,Operational
+IND-ARM-1026,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4243,6.6,3106,53,35.3,94.6,37.1,Operational
+IND-ARM-1027,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,3366,2.0,285,136,15.4,86.4,45.2,Operational
+IND-ARM-1028,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4152,-3.6,331,130,16.0,77.8,30.3,Operational
+IND-ARM-1029,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5273,-16.3,1306,92,23.2,65.1,76.8,Operational
+IND-ARM-1030,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5064,-9.9,397,93,11.6,74.4,19.3,Operational
+IND-ARM-1031,Arunachal - Tawang,AK-203 7.62mm,Small Arms,3645,5.7,343,97,5.2,84.4,80.2,Operational
+IND-ARM-1032,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,5199,-6.7,2171,182,31.0,78.3,24.3,Service Due
+IND-ARM-1033,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4675,-1.5,514,75,14.2,86.5,107.8,Operational
+IND-ARM-1034,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4799,-7.8,357,193,16.6,74.85,32.8,Operational
+IND-ARM-1035,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3031,6.0,143,112,13.5,88.4,131.9,Operational
+IND-ARM-1036,Galwan - DBO,SIG-716i 7.62mm,Small Arms,3952,-6.3,2216,62,29.0,78.5,22.9,Operational
+IND-ARM-1037,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,3829,-5.8,1758,229,34.4,54.8,57.4,Critical Maintenance
+IND-ARM-1038,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,5154,-10.0,524,220,20.9,62.4,22.9,Service Due
+IND-ARM-1039,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4757,-6.7,149,84,7.6,74.7,55.4,Operational
+IND-ARM-1040,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,3595,2.7,3731,115,48.0,84.1,11.7,Service Due
+IND-ARM-1041,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,4212,1.7,2403,25,19.3,92.0,49.7,Operational
+IND-ARM-1042,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4406,-9.3,1536,227,34.6,50.6,45.7,Critical Maintenance
+IND-ARM-1043,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,4463,-6.8,386,133,4.2,67.8,22.9,Operational
+IND-ARM-1044,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4886,-14.9,1635,3,19.6,79.7,101.1,Operational
+IND-ARM-1045,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4805,-19.9,1815,81,21.4,62.2,15.5,Operational
+IND-ARM-1046,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,5672,-25.7,514,35,1.8,64.5,28.3,Operational
+IND-ARM-1047,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,3814,7.0,562,159,18.0,70.8,23.7,Service Due
+IND-ARM-1048,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4889,-2.5,171,45,2.9,90.3,29.0,Operational
+IND-ARM-1049,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5034,4.3,2620,219,41.8,67.0,36.2,Critical Maintenance
+IND-ARM-1050,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,6000,-25.5,444,202,26.5,31.9,195.8,Critical Maintenance
+IND-ARM-1051,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,3458,16.0,3521,179,43.0,69.8,132.6,Critical Maintenance
+IND-ARM-1052,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4218,-0.8,1726,84,24.7,89.1,53.3,Operational
+IND-ARM-1053,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4003,4.7,3869,101,38.3,88.6,17.3,Service Due
+IND-ARM-1054,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4923,-1.4,3128,38,31.9,88.8,54.9,Operational
+IND-ARM-1055,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4901,-4.5,2869,14,24.3,93.4,56.8,Operational
+IND-ARM-1056,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4544,-6.3,1947,82,23.7,69.8,48.9,Operational
+IND-ARM-1057,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4062,-6.0,80,57,8.2,82.4,44.7,Operational
+IND-ARM-1058,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,6200,-19.6,1273,46,12.0,71.7,30.1,Operational
+IND-ARM-1059,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,3563,-2.4,1167,108,12.8,89.3,67.6,Operational
+IND-ARM-1060,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,5237,-8.3,1493,147,16.2,68.4,41.3,Operational
+IND-ARM-1061,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,3658,8.7,4782,135,57.4,75.6,159.8,Critical Maintenance
+IND-ARM-1062,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,3379,-0.0,1384,27,15.6,95.8,85.4,Operational
+IND-ARM-1063,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5195,-7.9,1611,19,14.4,82.9,26.1,Operational
+IND-ARM-1064,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5924,-14.6,96,17,1.6,79.2,17.6,Operational
+IND-ARM-1065,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4534,-2.8,1599,73,15.4,83.9,65.5,Operational
+IND-ARM-1066,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5359,-19.8,87,82,5.4,67.9,41.8,Operational
+IND-ARM-1067,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,4858,4.8,3448,97,38.2,78.7,86.2,Service Due
+IND-ARM-1068,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4203,12.2,3314,225,44.5,61.2,85.6,Critical Maintenance
+IND-ARM-1069,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,3589,-7.8,2104,209,36.6,63.1,27.5,Service Due
+IND-ARM-1070,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4970,-13.8,5610,65,55.7,72.5,18.3,Service Due
+IND-ARM-1071,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4434,0.2,289,200,16.1,74.9,20.9,Operational
+IND-ARM-1072,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4282,1.4,1043,110,20.0,86.2,82.3,Operational
+IND-ARM-1073,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4391,-7.1,213,92,10.6,79.9,31.3,Operational
+IND-ARM-1074,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4555,-3.6,775,37,11.3,82.0,74.8,Operational
+IND-ARM-1075,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4717,-1.7,1527,135,21.5,81.3,63.2,Operational
+IND-ARM-1076,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4587,-11.2,763,133,13.1,63.6,22.4,Operational
+IND-ARM-1077,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,4709,-12.7,2693,204,31.5,41.7,49.1,Critical Maintenance
+IND-ARM-1078,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,5630,-12.3,2621,218,40.1,52.8,32.3,Critical Maintenance
+IND-ARM-1079,Galwan - DBO,AK-203 7.62mm,Small Arms,4236,6.4,1468,23,17.5,95.1,25.4,Operational
+IND-ARM-1080,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5034,-6.0,711,121,18.8,76.1,48.7,Operational
+IND-ARM-1081,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3919,5.2,906,128,16.2,84.4,51.9,Operational
+IND-ARM-1082,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,5193,-2.6,684,100,10.6,84.2,36.5,Operational
+IND-ARM-1083,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,4371,-11.8,2144,19,12.7,78.2,44.1,Operational
+IND-ARM-1084,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4673,-5.3,263,149,17.4,59.2,141.8,Service Due
+IND-ARM-1085,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4034,-5.1,1851,141,27.1,70.5,33.3,Operational
+IND-ARM-1086,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,5770,-4.6,662,77,13.5,80.0,29.8,Operational
+IND-ARM-1087,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,5027,-7.3,1212,146,31.0,65.7,70.3,Service Due
+IND-ARM-1088,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5727,-10.3,6137,57,59.3,73.8,68.5,Critical Maintenance
+IND-ARM-1089,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,4620,-4.0,724,96,11.0,71.3,91.6,Operational
+IND-ARM-1090,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,3245,0.7,130,101,9.1,77.0,61.4,Operational
+IND-ARM-1091,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4320,-3.5,812,101,20.0,82.5,130.1,Operational
+IND-ARM-1092,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4274,-5.7,2046,194,32.6,64.3,74.6,Critical Maintenance
+IND-ARM-1093,Galwan - DBO,AK-203 7.62mm,Small Arms,4678,-5.3,2118,11,19.5,96.8,26.3,Operational
+IND-ARM-1094,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,5452,-14.1,367,182,17.9,59.8,86.0,Service Due
+IND-ARM-1095,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4570,-11.9,513,198,17.7,61.9,66.5,Service Due
+IND-ARM-1096,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,5151,-4.3,306,97,14.7,84.8,77.6,Operational
+IND-ARM-1097,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4948,-3.2,342,220,20.5,68.0,7.1,Service Due
+IND-ARM-1098,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,4998,-0.2,89,203,10.4,67.0,66.0,Operational
+IND-ARM-1099,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4244,-5.8,559,141,20.9,72.4,95.1,Operational
+IND-ARM-1100,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,5168,-13.3,5201,52,48.4,64.2,42.8,Service Due
+IND-ARM-1101,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,3775,-3.9,4816,96,47.9,81.5,20.0,Service Due
+IND-ARM-1102,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5279,-6.2,208,121,10.4,73.4,146.0,Operational
+IND-ARM-1103,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4196,-4.5,2006,232,35.8,68.7,66.8,Critical Maintenance
+IND-ARM-1104,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5403,-7.4,559,123,21.4,66.6,71.6,Operational
+IND-ARM-1105,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5208,-11.7,1590,179,26.0,70.0,83.0,Service Due
+IND-ARM-1106,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,3414,6.1,501,176,21.2,72.4,18.8,Service Due
+IND-ARM-1107,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,5025,-1.2,2116,43,23.3,91.7,170.0,Operational
+IND-ARM-1108,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4571,-0.4,251,208,18.0,64.0,183.2,Service Due
+IND-ARM-1109,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4227,7.3,863,87,12.6,97.1,27.2,Operational
+IND-ARM-1110,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4623,-3.7,297,78,4.2,79.8,19.9,Operational
+IND-ARM-1111,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,5089,-2.3,50,206,13.1,65.7,113.8,Service Due
+IND-ARM-1112,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4345,3.8,524,205,16.3,66.8,138.1,Service Due
+IND-ARM-1113,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,4487,-5.4,1265,160,24.2,68.9,52.1,Service Due
+IND-ARM-1114,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4821,-10.3,304,173,15.7,58.9,108.0,Service Due
+IND-ARM-1115,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4251,9.4,1172,163,19.1,82.5,85.8,Operational
+IND-ARM-1116,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,5559,-4.2,1078,218,24.5,67.8,48.8,Critical Maintenance
+IND-ARM-1117,Arunachal - Tawang,AK-203 7.62mm,Small Arms,2900,7.6,1743,142,22.0,79.4,14.5,Operational
+IND-ARM-1118,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4551,-3.6,624,177,18.6,66.6,135.6,Service Due
+IND-ARM-1119,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5363,-10.0,2191,25,26.8,87.2,38.3,Operational
+IND-ARM-1120,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3958,-3.5,2319,25,26.0,88.7,23.9,Operational
+IND-ARM-1121,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4697,-3.3,2346,111,27.7,75.0,64.3,Service Due
+IND-ARM-1122,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,3820,-11.7,1290,187,26.8,58.2,56.8,Service Due
+IND-ARM-1123,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4703,-4.9,7201,211,80.1,62.6,13.5,Critical Maintenance
+IND-ARM-1124,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,5169,-9.2,131,68,7.7,75.2,117.8,Operational
+IND-ARM-1125,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3748,-7.7,2555,128,38.3,79.2,38.4,Service Due
+IND-ARM-1126,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4276,2.3,1580,171,23.8,73.7,85.0,Operational
+IND-ARM-1127,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,3658,5.8,908,121,18.0,81.3,80.8,Operational
+IND-ARM-1128,Galwan - DBO,SIG-716i 7.62mm,Small Arms,3950,-2.6,10540,82,98.0,84.3,44.6,Critical Maintenance
+IND-ARM-1129,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4844,-2.9,2238,122,29.2,81.1,38.9,Operational
+IND-ARM-1130,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5135,-1.9,87,68,12.0,83.5,97.2,Operational
+IND-ARM-1131,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,3809,4.7,773,236,31.9,69.5,62.4,Critical Maintenance
+IND-ARM-1132,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,3688,-8.0,228,49,9.9,87.0,89.5,Operational
+IND-ARM-1133,Galwan - DBO,SIG-716i 7.62mm,Small Arms,2900,12.4,1663,79,15.1,90.9,84.5,Operational
+IND-ARM-1134,Siachen - Nubra,AK-203 7.62mm,Small Arms,5108,-9.2,387,175,17.7,71.9,143.0,Service Due
+IND-ARM-1135,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4413,5.5,1213,22,13.3,90.8,33.9,Operational
+IND-ARM-1136,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,5115,-2.9,1102,118,18.9,78.7,81.5,Operational
+IND-ARM-1137,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4504,-7.4,270,149,14.8,71.5,65.5,Operational
+IND-ARM-1138,Galwan - DBO,AK-203 7.62mm,Small Arms,5484,-9.7,250,161,12.4,65.4,36.0,Operational
+IND-ARM-1139,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,5305,-6.2,957,22,9.8,88.7,16.1,Operational
+IND-ARM-1140,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,4095,3.8,334,94,10.3,80.4,38.5,Operational
+IND-ARM-1141,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4999,-1.5,1899,227,39.6,66.8,20.5,Critical Maintenance
+IND-ARM-1142,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4370,-6.8,1641,81,22.8,74.3,44.9,Operational
+IND-ARM-1143,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4132,1.7,1197,166,27.8,72.6,41.6,Service Due
+IND-ARM-1144,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,3918,0.8,261,218,16.1,62.5,37.9,Service Due
+IND-ARM-1145,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,3866,8.1,1157,9,14.8,90.3,102.2,Operational
+IND-ARM-1146,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,5666,-3.5,1853,203,31.6,70.3,95.8,Critical Maintenance
+IND-ARM-1147,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,5663,1.9,445,63,20.5,93.4,66.1,Operational
+IND-ARM-1148,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4855,-7.1,3552,19,28.0,80.2,66.0,Operational
+IND-ARM-1149,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,3567,-6.5,156,75,11.7,76.6,29.0,Operational
+IND-ARM-1150,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,5123,-14.4,4692,140,63.2,65.1,113.4,Critical Maintenance
+IND-ARM-1151,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4810,-15.5,1848,152,34.2,60.2,22.1,Service Due
+IND-ARM-1152,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4604,-4.7,2165,235,35.1,54.0,145.5,Critical Maintenance
+IND-ARM-1153,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4719,-0.6,1191,184,27.0,71.5,71.3,Service Due
+IND-ARM-1154,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4239,-2.9,1186,237,28.2,58.3,30.5,Service Due
+IND-ARM-1155,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4060,-5.8,125,233,21.0,66.1,24.1,Service Due
+IND-ARM-1156,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4829,-13.8,2085,195,34.9,59.2,79.7,Critical Maintenance
+IND-ARM-1157,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4923,-10.0,6831,207,81.6,55.8,43.8,Critical Maintenance
+IND-ARM-1158,Siachen - Nubra,AK-203 7.62mm,Small Arms,5886,-9.4,361,133,10.6,66.9,14.5,Operational
+IND-ARM-1159,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,5404,-0.9,5524,68,62.1,90.0,69.3,Service Due
+IND-ARM-1160,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,5695,-20.5,4018,67,43.5,62.2,83.5,Service Due
+IND-ARM-1161,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4074,-5.2,784,43,6.2,81.8,22.5,Operational
+IND-ARM-1162,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,5145,-13.4,711,188,24.7,53.0,76.2,Service Due
+IND-ARM-1163,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4910,-7.2,3133,143,43.0,74.9,91.3,Service Due
+IND-ARM-1164,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5658,-10.6,1998,191,30.9,68.1,19.2,Service Due
+IND-ARM-1165,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4111,2.2,760,209,20.5,72.4,23.7,Operational
+IND-ARM-1166,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4348,-3.3,294,238,24.4,66.0,143.6,Service Due
+IND-ARM-1167,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,5097,-13.3,858,228,24.4,63.1,55.7,Service Due
+IND-ARM-1168,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,5148,-11.2,755,120,9.9,63.1,73.1,Operational
+IND-ARM-1169,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4431,-8.5,2914,105,21.2,69.6,96.5,Service Due
+IND-ARM-1170,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,3874,5.8,1944,39,20.4,88.2,168.4,Operational
+IND-ARM-1171,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,4097,4.9,1374,34,19.0,90.3,59.4,Operational
+IND-ARM-1172,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,3832,5.4,1784,118,28.5,80.8,76.0,Operational
+IND-ARM-1173,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4435,0.2,30,87,9.7,83.7,45.7,Operational
+IND-ARM-1174,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4217,2.6,2188,60,23.3,91.5,66.5,Operational
+IND-ARM-1175,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4619,-5.2,873,159,20.2,67.9,36.5,Service Due
+IND-ARM-1176,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,5519,-5.7,527,160,14.3,76.5,27.1,Operational
+IND-ARM-1177,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4448,1.5,168,233,19.3,62.5,7.1,Service Due
+IND-ARM-1178,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,5487,-6.3,542,68,9.4,78.4,37.3,Operational
+IND-ARM-1179,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4071,2.0,1623,130,20.3,66.9,56.9,Operational
+IND-ARM-1180,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4580,-13.3,1244,24,13.7,75.7,17.9,Operational
+IND-ARM-1181,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5465,-13.6,388,155,17.7,64.0,82.7,Operational
+IND-ARM-1182,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,2900,1.3,1626,37,23.1,89.9,74.9,Operational
+IND-ARM-1183,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,6200,-10.9,76,110,9.6,70.3,78.1,Operational
+IND-ARM-1184,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,3588,3.7,737,189,26.3,73.7,148.1,Critical Maintenance
+IND-ARM-1185,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,5184,-14.5,304,94,5.4,72.8,22.2,Operational
+IND-ARM-1186,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,3806,-9.6,1387,52,18.6,77.1,57.1,Operational
+IND-ARM-1187,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4244,-9.9,755,86,16.6,69.5,52.5,Operational
+IND-ARM-1188,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4711,-8.8,2325,16,20.6,83.4,12.3,Operational
+IND-ARM-1189,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4820,-0.8,2998,61,36.4,84.5,30.5,Operational
+IND-ARM-1190,Siachen - Nubra,AK-203 7.62mm,Small Arms,3929,4.2,1298,67,21.2,96.4,39.3,Operational
+IND-ARM-1191,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,5920,-1.5,690,55,10.7,86.7,53.2,Operational
+IND-ARM-1192,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,4594,1.2,1188,104,18.2,92.1,38.3,Operational
+IND-ARM-1193,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4088,-2.8,280,8,1.0,94.4,33.3,Operational
+IND-ARM-1194,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4829,-3.7,212,9,21.2,90.8,46.7,Operational
+IND-ARM-1195,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,5616,-1.6,459,220,24.5,76.4,187.7,Critical Maintenance
+IND-ARM-1196,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4163,-1.9,412,228,19.1,67.6,25.7,Service Due
+IND-ARM-1197,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4341,-1.0,2367,152,34.3,77.2,54.6,Service Due
+IND-ARM-1198,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,5621,-6.7,795,106,18.4,74.6,59.3,Operational
+IND-ARM-1199,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,5595,-4.9,173,101,10.0,82.4,146.1,Operational
+IND-ARM-1200,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4767,-9.5,5105,23,45.6,74.7,102.2,Service Due
+IND-ARM-1201,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,5199,-6.1,464,42,1.2,81.2,79.9,Operational
+IND-ARM-1202,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,4784,-11.3,313,235,18.6,57.2,22.7,Service Due
+IND-ARM-1203,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4373,-2.7,2806,231,40.7,67.4,105.0,Critical Maintenance
+IND-ARM-1204,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,3916,-2.1,1850,72,18.7,83.3,20.1,Operational
+IND-ARM-1205,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,5278,-9.7,1421,153,29.5,71.1,43.1,Service Due
+IND-ARM-1206,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,5081,-6.2,1208,115,21.2,62.8,49.1,Operational
+IND-ARM-1207,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4618,-3.7,1565,69,17.4,85.5,7.1,Operational
+IND-ARM-1208,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4199,-5.4,4943,211,64.7,65.7,25.9,Critical Maintenance
+IND-ARM-1209,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4902,-5.3,4069,113,49.5,74.2,47.7,Critical Maintenance
+IND-ARM-1210,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5926,-1.4,530,78,19.5,80.5,3.2,Operational
+IND-ARM-1211,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4507,-5.5,108,25,1.5,82.4,39.0,Operational
+IND-ARM-1212,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,4925,-11.1,74,67,4.3,80.3,66.6,Operational
+IND-ARM-1213,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,5028,-8.3,887,9,12.1,83.8,4.4,Operational
+IND-ARM-1214,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4960,-0.1,480,29,4.4,92.0,58.4,Operational
+IND-ARM-1215,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,4585,-0.8,1634,113,29.8,74.85,26.9,Service Due
+IND-ARM-1216,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4462,-6.9,1139,189,26.1,61.3,80.2,Service Due
+IND-ARM-1217,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4861,1.0,841,212,25.6,64.2,17.2,Service Due
+IND-ARM-1218,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,5729,-13.2,2367,216,40.2,51.9,29.8,Critical Maintenance
+IND-ARM-1219,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4091,-12.8,1156,102,17.2,64.0,14.5,Operational
+IND-ARM-1220,Galwan - DBO,Carl Gustaf M4,Anti-Armor,3825,12.7,2191,178,36.7,77.5,53.0,Service Due
+IND-ARM-1221,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,5036,-14.9,3599,16,29.9,84.5,31.5,Operational
+IND-ARM-1222,Arunachal - Tawang,AK-203 7.62mm,Small Arms,3668,14.4,4539,132,57.5,86.2,55.8,Critical Maintenance
+IND-ARM-1223,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,4770,-1.2,1027,180,21.4,76.9,161.9,Service Due
+IND-ARM-1224,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,5763,-19.5,30,24,1.0,67.1,28.3,Operational
+IND-ARM-1225,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4216,-1.5,721,48,9.9,91.2,19.3,Operational
+IND-ARM-1226,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,5461,-16.2,5747,94,53.1,60.2,48.9,Critical Maintenance
+IND-ARM-1227,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4368,-8.8,4371,142,56.1,66.1,62.8,Critical Maintenance
+IND-ARM-1228,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4214,-4.1,367,185,18.9,72.9,19.5,Operational
+IND-ARM-1229,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4396,-4.3,3340,126,31.9,77.5,24.0,Operational
+IND-ARM-1230,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,4490,-4.2,2251,191,40.3,66.1,44.7,Service Due
+IND-ARM-1231,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4326,8.0,167,159,7.4,79.6,55.0,Operational
+IND-ARM-1232,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4936,3.4,1490,66,23.6,84.8,88.4,Operational
+IND-ARM-1233,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,5101,-10.4,2911,150,36.1,62.0,121.0,Critical Maintenance
+IND-ARM-1234,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3077,2.3,377,107,11.8,83.9,129.6,Operational
+IND-ARM-1235,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,5304,-6.6,854,52,13.2,73.9,132.5,Operational
+IND-ARM-1236,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,4761,-12.0,3254,220,45.9,58.2,16.9,Critical Maintenance
+IND-ARM-1237,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,5048,-5.3,2004,65,20.1,80.2,42.3,Operational
+IND-ARM-1238,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,3908,-3.8,3694,169,49.0,68.5,63.6,Critical Maintenance
+IND-ARM-1239,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,5855,-6.4,2419,180,33.7,72.6,56.1,Service Due
+IND-ARM-1240,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4114,2.3,1662,233,29.7,71.0,52.0,Critical Maintenance
+IND-ARM-1241,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4332,2.7,415,227,23.3,67.4,45.9,Service Due
+IND-ARM-1242,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,4588,4.2,392,49,2.3,95.5,94.4,Operational
+IND-ARM-1243,Galwan - DBO,AK-203 7.62mm,Small Arms,5483,-12.4,2543,36,31.5,72.8,54.1,Operational
+IND-ARM-1244,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,3943,9.8,4578,214,65.8,74.5,22.9,Critical Maintenance
+IND-ARM-1245,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4192,-2.1,1892,230,38.4,64.5,81.3,Critical Maintenance
+IND-ARM-1246,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,5095,1.5,2877,71,32.8,87.1,165.9,Operational
+IND-ARM-1247,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,5173,-9.0,1329,179,27.1,66.1,70.6,Service Due
+IND-ARM-1248,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4395,-6.6,1645,230,30.4,57.0,45.4,Critical Maintenance
+IND-ARM-1249,Galwan - DBO,AK-203 7.62mm,Small Arms,3721,-2.2,1553,195,23.4,64.3,13.1,Service Due
+IND-ARM-1250,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4172,-8.0,1350,73,9.9,71.7,59.5,Operational
+IND-ARM-1251,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,5349,-3.1,1365,139,29.5,73.1,43.8,Service Due
+IND-ARM-1252,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,3583,4.9,4916,168,58.4,71.1,84.5,Critical Maintenance
+IND-ARM-1253,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4036,-1.9,75,238,15.3,62.8,63.8,Service Due
+IND-ARM-1254,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4841,-5.2,2874,231,35.0,71.3,8.9,Service Due
+IND-ARM-1255,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,5258,-10.2,528,127,9.8,66.0,55.5,Operational
+IND-ARM-1256,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4327,-5.6,6431,54,21.2,76.8,65.7,Critical Maintenance
+IND-ARM-1257,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,3753,-12.7,434,164,21.0,65.8,90.1,Service Due
+IND-ARM-1258,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4786,-8.7,244,179,13.3,70.9,36.2,Operational
+IND-ARM-1259,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,3886,1.9,594,64,11.4,81.6,38.8,Operational
+IND-ARM-1260,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4066,-4.6,822,127,15.0,75.8,92.0,Operational
+IND-ARM-1261,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4514,-5.0,1981,136,24.4,72.6,25.8,Service Due
+IND-ARM-1262,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4541,-4.8,350,53,6.3,77.3,69.6,Operational
+IND-ARM-1263,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4973,8.6,3224,197,46.2,70.0,132.4,Critical Maintenance
+IND-ARM-1264,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4489,2.5,1799,172,36.7,78.0,100.4,Service Due
+IND-ARM-1265,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,3766,-2.6,330,109,3.9,83.6,77.8,Operational
+IND-ARM-1266,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4521,-4.8,660,31,6.0,90.1,2.0,Operational
+IND-ARM-1267,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4880,-5.6,24,78,10.0,82.8,56.9,Operational
+IND-ARM-1268,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,3443,14.5,1415,27,5.3,88.1,114.8,Operational
+IND-ARM-1269,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4785,-11.1,3996,234,55.0,54.2,44.2,Critical Maintenance
+IND-ARM-1270,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,3020,5.1,419,148,20.5,86.7,42.8,Operational
+IND-ARM-1271,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,5130,-14.1,1167,122,20.6,63.3,44.5,Operational
+IND-ARM-1272,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4073,-2.5,3023,115,34.8,74.85,40.1,Service Due
+IND-ARM-1273,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4567,3.7,12000,100,98.0,90.1,158.0,Critical Maintenance
+IND-ARM-1274,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3616,-3.6,266,46,9.2,91.3,36.8,Operational
+IND-ARM-1275,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4319,-8.2,304,151,7.0,66.0,61.8,Operational
+IND-ARM-1276,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,3472,1.7,926,137,20.3,82.6,6.2,Operational
+IND-ARM-1277,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4592,-13.3,1347,91,21.9,67.8,39.4,Operational
+IND-ARM-1278,Galwan - DBO,Carl Gustaf M4,Anti-Armor,5609,-18.8,122,144,10.8,55.8,58.4,Service Due
+IND-ARM-1279,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5787,-18.2,1103,72,11.7,64.3,89.0,Operational
+IND-ARM-1280,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4799,-1.6,1003,118,18.8,78.2,7.7,Operational
+IND-ARM-1281,Galwan - DBO,AK-203 7.62mm,Small Arms,4607,-6.4,4753,199,62.1,70.2,108.8,Critical Maintenance
+IND-ARM-1282,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4177,7.3,3459,88,37.6,86.6,98.6,Service Due
+IND-ARM-1283,Galwan - DBO,AK-203 7.62mm,Small Arms,3666,5.9,889,235,39.3,64.0,118.3,Critical Maintenance
+IND-ARM-1284,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,3503,-2.6,2153,125,28.1,73.6,55.6,Service Due
+IND-ARM-1285,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4316,-4.2,3127,40,32.6,81.5,171.0,Service Due
+IND-ARM-1286,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4782,-7.6,2745,83,25.1,70.6,42.8,Operational
+IND-ARM-1287,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4823,-4.7,749,84,7.1,81.2,27.0,Operational
+IND-ARM-1288,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4763,-5.9,1659,149,33.1,68.4,48.7,Service Due
+IND-ARM-1289,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,3528,4.4,3192,123,43.3,82.1,85.7,Service Due
+IND-ARM-1290,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4926,-1.8,912,187,20.8,66.9,9.2,Operational
+IND-ARM-1291,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,3997,-0.2,76,22,2.2,93.5,35.9,Operational
+IND-ARM-1292,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4299,-12.0,2775,76,34.4,66.5,97.2,Service Due
+IND-ARM-1293,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,6200,-18.0,2154,51,34.2,65.2,44.9,Operational
+IND-ARM-1294,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4190,2.0,864,39,13.2,90.9,19.6,Operational
+IND-ARM-1295,Galwan - DBO,Carl Gustaf M4,Anti-Armor,5342,-5.1,1749,12,14.3,83.0,58.2,Operational
+IND-ARM-1296,Siachen - Nubra,AK-203 7.62mm,Small Arms,4973,-6.2,2014,89,19.5,85.6,5.6,Operational
+IND-ARM-1297,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,2922,0.5,2900,210,42.1,67.2,6.2,Service Due
+IND-ARM-1298,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,3704,-5.5,2487,150,37.2,76.4,14.7,Service Due
+IND-ARM-1299,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,3327,-1.5,617,153,15.8,80.3,89.0,Operational
+IND-ARM-1300,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4685,-10.1,2141,15,16.1,84.3,66.4,Operational
+IND-ARM-1301,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4554,-3.7,356,158,21.7,74.7,11.5,Operational
+IND-ARM-1302,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4024,0.2,79,204,20.1,62.1,52.1,Service Due
+IND-ARM-1303,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4057,-3.9,5320,85,53.5,75.6,18.7,Service Due
+IND-ARM-1304,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,3001,-4.9,2825,115,38.9,78.6,28.4,Service Due
+IND-ARM-1305,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,3696,0.5,143,59,11.6,87.8,121.0,Operational
+IND-ARM-1306,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4445,-8.6,47,101,6.2,77.8,221.1,Operational
+IND-ARM-1307,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4118,4.5,1719,43,26.2,92.6,73.7,Operational
+IND-ARM-1308,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,3526,-0.1,84,186,22.5,60.5,59.5,Service Due
+IND-ARM-1309,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4385,1.8,696,135,20.8,88.6,64.4,Operational
+IND-ARM-1310,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,4167,-2.7,1327,32,21.2,94.1,106.6,Operational
+IND-ARM-1311,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5542,-8.3,701,3,1.0,87.6,193.3,Operational
+IND-ARM-1312,Galwan - DBO,AK-203 7.62mm,Small Arms,5143,-6.4,791,109,14.9,79.2,73.3,Operational
+IND-ARM-1313,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4900,-2.4,1324,150,22.5,75.4,52.2,Operational
+IND-ARM-1314,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4429,-1.3,698,50,17.0,87.0,27.4,Operational
+IND-ARM-1315,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4422,-2.7,3015,128,30.8,81.1,242.0,Critical Maintenance
+IND-ARM-1316,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5340,-4.7,839,196,27.1,67.3,29.8,Service Due
+IND-ARM-1317,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,5876,-10.1,1907,65,20.2,74.3,143.4,Operational
+IND-ARM-1318,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,3755,7.5,3451,187,36.3,67.8,73.3,Critical Maintenance
+IND-ARM-1319,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5254,6.4,1491,97,20.6,87.2,59.7,Operational
+IND-ARM-1320,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4986,-9.8,686,93,12.0,75.7,171.4,Operational
+IND-ARM-1321,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,5488,-14.6,503,30,9.4,79.0,47.3,Operational
+IND-ARM-1322,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,5065,-0.5,1575,176,33.5,75.8,65.5,Service Due
+IND-ARM-1323,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,5309,-15.3,1335,121,23.0,55.2,50.8,Service Due
+IND-ARM-1324,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3958,-2.1,657,101,19.8,76.0,90.3,Operational
+IND-ARM-1325,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4273,-3.1,306,112,14.4,77.8,122.5,Operational
+IND-ARM-1326,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,5367,-10.3,15,186,19.7,57.6,29.1,Service Due
+IND-ARM-1327,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,5025,-9.9,2858,136,40.6,66.1,60.7,Critical Maintenance
+IND-ARM-1328,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,3628,-5.6,524,33,12.9,84.3,48.7,Operational
+IND-ARM-1329,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4608,-0.1,507,70,18.4,87.5,83.1,Operational
+IND-ARM-1330,Galwan - DBO,SIG-716i 7.62mm,Small Arms,3609,1.4,166,37,3.7,95.4,86.1,Operational
+IND-ARM-1331,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,5238,-11.7,2225,206,35.1,63.2,34.7,Critical Maintenance
+IND-ARM-1332,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4046,3.1,3111,181,21.2,75.6,67.5,Critical Maintenance
+IND-ARM-1333,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4315,3.6,1062,49,8.2,84.2,30.6,Operational
+IND-ARM-1334,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4955,-3.6,881,197,20.6,62.3,149.8,Service Due
+IND-ARM-1335,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,5163,-10.0,3463,74,35.9,69.7,110.1,Service Due
+IND-ARM-1336,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4337,-11.2,35,145,21.2,65.9,36.5,Operational
+IND-ARM-1337,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,2900,5.5,1734,83,28.7,88.4,75.6,Operational
+IND-ARM-1338,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,3851,-1.0,530,138,15.7,71.7,14.1,Operational
+IND-ARM-1339,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,3855,-0.7,1020,193,25.3,69.2,51.1,Service Due
+IND-ARM-1340,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,5482,-8.9,1517,237,31.4,64.3,102.2,Critical Maintenance
+IND-ARM-1341,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5194,4.4,1227,132,24.0,86.5,46.5,Operational
+IND-ARM-1342,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5254,-2.1,2684,232,46.8,60.0,34.0,Critical Maintenance
+IND-ARM-1343,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,3345,4.3,483,93,14.3,87.7,21.4,Operational
+IND-ARM-1344,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4521,5.5,1578,67,20.9,93.8,24.5,Operational
+IND-ARM-1345,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4513,-13.6,606,220,24.0,50.6,98.2,Critical Maintenance
+IND-ARM-1346,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4038,1.1,3172,148,36.7,82.3,97.0,Critical Maintenance
+IND-ARM-1347,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,5401,-9.3,2029,206,33.5,55.8,62.2,Critical Maintenance
+IND-ARM-1348,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4487,-13.5,1710,99,22.5,64.7,145.2,Service Due
+IND-ARM-1349,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5860,-7.6,2162,73,29.0,79.4,30.9,Operational
+IND-ARM-1350,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,5041,-18.3,7189,5,65.0,70.7,14.0,Critical Maintenance
+IND-ARM-1351,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5234,-9.8,120,79,10.9,83.2,27.3,Operational
+IND-ARM-1352,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,5381,-13.4,149,5,3.9,81.4,73.3,Operational
+IND-ARM-1353,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4001,-6.8,1325,4,13.1,84.2,162.3,Operational
+IND-ARM-1354,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4418,2.6,1451,236,32.8,63.8,74.6,Critical Maintenance
+IND-ARM-1355,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,3871,4.9,102,128,7.9,73.1,44.1,Operational
+IND-ARM-1356,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5268,-10.9,2307,95,28.1,62.8,35.9,Operational
+IND-ARM-1357,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4607,-4.2,5361,94,53.4,77.5,117.9,Critical Maintenance
+IND-ARM-1358,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3334,4.7,792,164,18.1,83.2,135.9,Operational
+IND-ARM-1359,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4550,-7.6,86,145,15.1,60.5,56.6,Operational
+IND-ARM-1360,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4509,-6.8,1923,13,14.2,89.5,19.9,Operational
+IND-ARM-1361,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,4632,0.9,680,221,21.2,65.1,43.7,Service Due
+IND-ARM-1362,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,2900,5.9,277,65,6.0,88.0,61.0,Operational
+IND-ARM-1363,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5243,-16.9,1,198,18.9,61.5,42.8,Service Due
+IND-ARM-1364,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,5446,-11.5,1320,8,15.3,82.2,78.5,Operational
+IND-ARM-1365,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,5004,-6.2,270,138,20.1,74.5,56.6,Operational
+IND-ARM-1366,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,5073,-2.6,516,47,13.4,89.0,85.9,Operational
+IND-ARM-1367,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,5257,-6.9,803,237,21.2,61.0,66.1,Critical Maintenance
+IND-ARM-1368,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,3516,-7.9,2045,115,28.1,77.2,85.0,Service Due
+IND-ARM-1369,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,3960,-2.3,282,127,10.9,78.5,48.5,Operational
+IND-ARM-1370,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,3638,8.0,4351,178,50.7,81.0,51.2,Critical Maintenance
+IND-ARM-1371,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,5223,-14.2,977,160,29.4,63.0,40.2,Service Due
+IND-ARM-1372,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4385,6.2,1150,181,25.2,75.1,29.6,Service Due
+IND-ARM-1373,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,3924,5.8,2294,227,38.0,76.4,119.5,Critical Maintenance
+IND-ARM-1374,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,5304,-3.7,1309,8,20.8,93.6,66.2,Operational
+IND-ARM-1375,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5670,2.9,609,17,3.3,87.7,168.1,Operational
+IND-ARM-1376,Galwan - DBO,Carl Gustaf M4,Anti-Armor,3911,-12.2,285,219,20.9,60.9,66.7,Critical Maintenance
+IND-ARM-1377,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4422,-2.8,1173,119,22.5,80.0,116.8,Service Due
+IND-ARM-1378,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,3646,6.0,1426,48,14.5,86.3,64.1,Operational
+IND-ARM-1379,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4975,-12.3,1111,175,27.9,59.0,69.8,Critical Maintenance
+IND-ARM-1380,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,5071,-15.7,44,144,22.2,59.9,53.9,Service Due
+IND-ARM-1381,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4274,-12.5,2202,226,33.5,55.7,33.4,Critical Maintenance
+IND-ARM-1382,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3985,-0.5,464,118,21.2,77.8,41.7,Operational
+IND-ARM-1383,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,5362,-7.2,5388,89,54.8,76.2,37.0,Service Due
+IND-ARM-1384,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4382,-2.5,364,197,17.8,71.1,38.1,Operational
+IND-ARM-1385,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4807,-3.0,1005,28,18.6,88.2,41.7,Operational
+IND-ARM-1386,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,5055,-7.8,1275,213,18.4,69.7,84.1,Service Due
+IND-ARM-1387,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,3596,4.6,9,140,11.9,81.9,50.3,Operational
+IND-ARM-1388,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,5122,-9.9,230,64,12.1,77.3,68.1,Operational
+IND-ARM-1389,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4564,-8.1,275,74,8.3,74.85,124.6,Operational
+IND-ARM-1390,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4826,-13.1,1931,31,19.6,68.1,54.1,Operational
+IND-ARM-1391,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,3898,0.6,1705,30,21.7,91.0,64.1,Operational
+IND-ARM-1392,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4049,-5.3,64,140,14.1,74.85,78.2,Operational
+IND-ARM-1393,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,5681,-2.4,363,136,19.4,70.4,79.7,Operational
+IND-ARM-1394,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,4138,-6.8,4077,19,39.7,85.5,30.8,Operational
+IND-ARM-1395,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4949,5.5,1723,166,28.3,73.1,55.6,Service Due
+IND-ARM-1396,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,3739,-4.3,450,199,28.2,67.0,75.2,Service Due
+IND-ARM-1397,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,3482,-1.9,77,224,18.0,65.8,181.6,Service Due
+IND-ARM-1398,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,5582,-10.6,512,152,15.0,64.4,84.6,Operational
+IND-ARM-1399,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4319,-2.1,92,76,2.6,88.2,36.4,Operational
+IND-ARM-1400,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4132,-0.5,1633,185,32.4,62.1,23.8,Service Due
+IND-ARM-1401,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4997,-6.8,4866,239,64.8,60.3,29.1,Critical Maintenance
+IND-ARM-1402,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4101,-2.2,495,110,9.0,85.6,95.9,Operational
+IND-ARM-1403,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4740,-2.6,1100,182,26.8,69.4,34.9,Service Due
+IND-ARM-1404,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4486,-8.2,3445,112,41.7,69.5,134.5,Critical Maintenance
+IND-ARM-1405,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,5106,-15.8,779,31,14.3,67.6,62.1,Operational
+IND-ARM-1406,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,3885,0.9,925,24,12.3,93.2,40.7,Operational
+IND-ARM-1407,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4144,-2.3,288,33,1.5,81.2,33.5,Operational
+IND-ARM-1408,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,5141,0.1,352,145,8.9,78.1,81.1,Operational
+IND-ARM-1409,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,3929,3.4,3539,169,47.6,73.1,18.8,Service Due
+IND-ARM-1410,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,3803,3.2,4938,161,58.4,76.1,38.6,Critical Maintenance
+IND-ARM-1411,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,5025,-5.9,772,128,13.5,69.8,199.7,Service Due
+IND-ARM-1412,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4548,1.8,4624,217,58.4,85.3,32.4,Critical Maintenance
+IND-ARM-1413,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,3017,7.4,211,184,14.3,76.0,25.7,Operational
+IND-ARM-1414,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,3996,1.3,646,215,21.9,70.6,31.3,Service Due
+IND-ARM-1415,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,4928,-20.1,338,33,1.0,67.9,35.3,Operational
+IND-ARM-1416,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4688,1.7,155,156,11.4,81.1,87.9,Operational
+IND-ARM-1417,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4703,-5.4,430,83,10.9,71.2,24.3,Operational
+IND-ARM-1418,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4297,1.2,20,192,13.6,75.6,144.4,Service Due
+IND-ARM-1419,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,3741,-5.7,893,134,20.0,68.0,39.1,Operational
+IND-ARM-1420,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4941,-6.3,58,236,17.9,62.9,49.8,Service Due
+IND-ARM-1421,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4558,-3.0,6966,42,64.4,87.4,66.5,Service Due
+IND-ARM-1422,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4419,-0.8,3488,50,31.1,89.5,39.2,Operational
+IND-ARM-1423,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5171,-15.6,5252,191,70.4,74.85,79.3,Critical Maintenance
+IND-ARM-1424,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4704,0.4,3474,132,39.0,77.4,66.3,Critical Maintenance
+IND-ARM-1425,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,5316,-10.5,3711,94,38.0,67.5,165.2,Service Due
+IND-ARM-1426,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4487,6.2,1336,115,25.2,81.6,117.3,Operational
+IND-ARM-1427,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4646,-2.7,332,134,16.9,85.9,90.3,Operational
+IND-ARM-1428,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,3515,2.8,3832,202,48.5,74.1,33.6,Critical Maintenance
+IND-ARM-1429,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4244,2.7,559,124,15.5,81.2,88.4,Operational
+IND-ARM-1430,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5643,-9.7,4348,177,57.8,53.9,100.8,Critical Maintenance
+IND-ARM-1431,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4519,-1.8,980,151,18.9,71.6,47.7,Operational
+IND-ARM-1432,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,5319,-4.1,1400,238,30.1,60.4,101.9,Critical Maintenance
+IND-ARM-1433,Galwan - DBO,AK-203 7.62mm,Small Arms,5553,-9.9,524,33,7.9,74.85,49.5,Operational
+IND-ARM-1434,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,3816,-5.4,1297,82,20.2,83.3,70.9,Operational
+IND-ARM-1435,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,3678,-1.9,6467,165,85.3,79.2,62.3,Critical Maintenance
+IND-ARM-1436,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,5761,-12.2,2262,44,20.9,77.8,64.6,Operational
+IND-ARM-1437,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,4368,-6.3,9796,200,98.0,63.3,20.7,Critical Maintenance
+IND-ARM-1438,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,3090,0.9,2426,118,30.6,82.3,163.3,Service Due
+IND-ARM-1439,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4575,-10.4,624,166,18.0,61.8,83.3,Service Due
+IND-ARM-1440,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4186,-4.5,1190,26,19.5,89.9,78.8,Operational
+IND-ARM-1441,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4898,-18.1,2111,119,22.0,59.4,38.5,Service Due
+IND-ARM-1442,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4577,-10.8,915,76,12.4,75.6,103.5,Operational
+IND-ARM-1443,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,2900,10.9,1980,74,29.3,88.4,5.9,Operational
+IND-ARM-1444,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4877,-11.5,6555,168,78.5,56.4,48.0,Critical Maintenance
+IND-ARM-1445,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4852,-2.5,359,209,18.8,64.5,32.5,Service Due
+IND-ARM-1446,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4583,-4.9,7615,88,75.2,75.9,87.3,Critical Maintenance
+IND-ARM-1447,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,5389,-7.3,2491,20,16.3,71.2,29.7,Operational
+IND-ARM-1448,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,3302,-0.4,644,40,9.7,89.1,83.2,Operational
+IND-ARM-1449,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4289,-4.3,2406,130,26.5,77.6,158.6,Service Due
+IND-ARM-1450,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,5023,-1.9,3290,49,35.4,90.9,46.3,Operational
+IND-ARM-1451,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4254,-6.8,4440,209,56.3,68.4,117.0,Critical Maintenance
+IND-ARM-1452,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4086,-2.2,2611,155,36.0,72.0,28.3,Service Due
+IND-ARM-1453,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4720,-8.7,1111,168,23.2,78.8,98.3,Service Due
+IND-ARM-1454,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,5273,-14.3,210,33,10.5,74.9,18.5,Operational
+IND-ARM-1455,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4425,-8.2,2565,5,26.4,87.6,7.1,Operational
+IND-ARM-1456,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4492,0.6,406,113,11.3,80.3,57.0,Operational
+IND-ARM-1457,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4568,-6.6,805,147,20.3,75.3,53.8,Operational
+IND-ARM-1458,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,3294,-8.1,373,77,3.5,79.8,88.0,Operational
+IND-ARM-1459,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,6022,-16.9,155,31,1.0,75.0,38.9,Operational
+IND-ARM-1460,Galwan - DBO,AK-203 7.62mm,Small Arms,3392,3.3,732,60,11.1,84.9,29.1,Operational
+IND-ARM-1461,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,3561,2.0,2609,238,46.7,74.5,34.3,Critical Maintenance
+IND-ARM-1462,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4631,-7.5,1546,77,23.1,73.1,24.0,Operational
+IND-ARM-1463,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4257,-2.6,557,144,22.5,72.4,53.5,Operational
+IND-ARM-1464,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,3293,0.6,1160,7,7.0,93.2,34.5,Operational
+IND-ARM-1465,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4218,-1.9,31,158,12.5,75.1,85.0,Operational
+IND-ARM-1466,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4597,3.3,5092,101,56.9,82.1,131.7,Critical Maintenance
+IND-ARM-1467,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5783,-16.5,998,24,6.3,78.1,33.2,Operational
+IND-ARM-1468,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,2936,15.0,49,86,6.2,81.4,72.0,Operational
+IND-ARM-1469,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,5252,-17.5,1645,236,30.1,47.0,109.7,Critical Maintenance
+IND-ARM-1470,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,5246,14.4,3361,205,47.6,76.2,77.2,Critical Maintenance
+IND-ARM-1471,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4256,1.3,4460,109,50.1,82.1,30.3,Service Due
+IND-ARM-1472,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4154,-0.5,3448,132,51.5,79.9,52.6,Service Due
+IND-ARM-1473,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4419,1.6,962,9,9.8,97.2,40.1,Operational
+IND-ARM-1474,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4583,-5.9,3465,140,42.5,77.4,95.1,Critical Maintenance
+IND-ARM-1475,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4292,0.4,654,155,23.8,68.9,55.4,Service Due
+IND-ARM-1476,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,5313,-9.6,289,215,22.4,65.3,6.6,Service Due
+IND-ARM-1477,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3106,5.0,627,35,6.0,89.1,64.6,Operational
+IND-ARM-1478,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,3641,-2.3,102,196,15.0,74.0,102.0,Service Due
+IND-ARM-1479,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,3727,7.2,3717,90,38.6,87.3,108.0,Service Due
+IND-ARM-1480,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4854,-4.2,995,219,24.0,72.8,68.1,Critical Maintenance
+IND-ARM-1481,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,3356,8.3,1179,79,23.2,91.0,30.1,Operational
+IND-ARM-1482,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4716,0.7,520,231,19.9,70.1,11.9,Service Due
+IND-ARM-1483,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,3067,-5.0,4032,40,42.6,86.9,99.7,Service Due
+IND-ARM-1484,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,6200,-8.5,665,54,13.1,85.1,42.1,Operational
+IND-ARM-1485,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4930,5.9,906,11,10.9,95.2,49.0,Operational
+IND-ARM-1486,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5053,-10.3,3331,80,37.2,72.2,19.0,Operational
+IND-ARM-1487,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4269,5.0,171,76,9.6,88.1,31.6,Operational
+IND-ARM-1488,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4660,-11.3,3201,88,37.5,68.0,52.8,Service Due
+IND-ARM-1489,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,5462,-9.8,306,158,13.5,59.1,28.5,Operational
+IND-ARM-1490,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4510,-9.0,7060,85,21.2,74.9,97.1,Critical Maintenance
+IND-ARM-1491,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4287,7.7,432,127,16.3,79.8,156.1,Operational
+IND-ARM-1492,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,5392,-8.7,2814,38,32.4,87.4,110.8,Operational
+IND-ARM-1493,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,3936,6.0,71,158,20.4,76.2,168.0,Operational
+IND-ARM-1494,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,3649,-8.6,2228,203,40.4,61.1,54.2,Critical Maintenance
+IND-ARM-1495,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4879,-8.4,2993,91,37.0,70.2,32.7,Service Due
+IND-ARM-1496,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4325,-11.6,710,126,19.3,65.2,15.7,Operational
+IND-ARM-1497,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5073,-19.0,1627,176,32.6,54.3,16.9,Service Due
+IND-ARM-1498,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5288,-11.4,3816,47,35.8,75.2,22.2,Operational
+IND-ARM-1499,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4360,4.7,613,219,24.4,71.9,150.7,Service Due
+IND-ARM-1500,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4005,1.1,1609,173,34.8,75.5,24.7,Service Due
+IND-ARM-1501,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,3731,-2.0,1068,59,14.1,85.3,3.6,Operational
+IND-ARM-1502,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4437,-0.5,4885,232,61.3,67.2,150.8,Critical Maintenance
+IND-ARM-1503,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,6200,-16.5,2303,15,21.4,71.2,33.3,Operational
+IND-ARM-1504,Siachen - Nubra,AK-203 7.62mm,Small Arms,3736,5.6,88,150,15.2,88.4,40.3,Operational
+IND-ARM-1505,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5288,-15.8,535,230,21.2,51.9,49.5,Service Due
+IND-ARM-1506,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4940,1.7,241,73,12.7,80.4,38.5,Operational
+IND-ARM-1507,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,5186,-9.8,65,164,13.7,67.0,12.1,Operational
+IND-ARM-1508,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4265,-3.4,3473,160,42.8,70.9,6.1,Critical Maintenance
+IND-ARM-1509,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4830,-7.9,65,161,11.9,73.0,61.1,Operational
+IND-ARM-1510,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4339,1.7,3954,179,44.7,74.0,31.1,Service Due
+IND-ARM-1511,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,5094,-22.9,268,65,3.4,56.5,47.6,Operational
+IND-ARM-1512,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4811,-1.2,2643,213,39.7,70.0,21.7,Service Due
+IND-ARM-1513,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,3274,-0.1,1215,225,21.2,74.85,101.2,Critical Maintenance
+IND-ARM-1514,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4708,-5.6,3099,66,29.8,78.2,42.5,Operational
+IND-ARM-1515,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4406,-6.4,1845,180,28.9,70.6,112.9,Service Due
+IND-ARM-1516,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,5431,-7.1,4109,176,44.4,74.85,115.7,Critical Maintenance
+IND-ARM-1517,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,3675,-11.5,1376,41,18.6,73.0,93.9,Operational
+IND-ARM-1518,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,3977,0.9,644,114,15.9,73.2,3.2,Operational
+IND-ARM-1519,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4779,2.8,1635,179,26.1,78.4,59.1,Service Due
+IND-ARM-1520,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,5636,-13.9,1039,128,18.5,69.0,94.3,Service Due
+IND-ARM-1521,Galwan - DBO,AK-203 7.62mm,Small Arms,5245,-5.5,3554,109,41.0,79.0,10.5,Service Due
+IND-ARM-1522,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4598,2.6,848,112,3.0,78.5,59.6,Operational
+IND-ARM-1523,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,3959,8.7,1811,14,19.0,87.5,58.8,Operational
+IND-ARM-1524,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,5140,-7.0,1548,27,18.4,92.8,32.3,Operational
+IND-ARM-1525,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,5200,-16.9,3126,215,53.9,48.8,8.1,Critical Maintenance
+IND-ARM-1526,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4493,-8.4,481,220,23.2,59.0,47.4,Service Due
+IND-ARM-1527,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4820,-5.5,208,127,18.7,74.3,88.1,Operational
+IND-ARM-1528,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4384,-5.0,1385,22,16.5,88.6,78.4,Operational
+IND-ARM-1529,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3934,-7.5,686,34,13.4,85.7,86.9,Operational
+IND-ARM-1530,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4745,-15.3,1081,15,9.2,73.9,14.5,Operational
+IND-ARM-1531,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4953,-13.4,7838,220,84.3,46.8,114.1,Critical Maintenance
+IND-ARM-1532,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,3780,6.6,3145,145,42.6,79.7,75.9,Service Due
+IND-ARM-1533,Arunachal - Tawang,AK-203 7.62mm,Small Arms,6200,-11.6,1009,139,26.5,70.1,10.7,Operational
+IND-ARM-1534,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,4860,-8.8,1493,87,21.9,72.0,16.7,Operational
+IND-ARM-1535,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,5900,-7.5,1854,167,33.2,62.1,176.0,Critical Maintenance
+IND-ARM-1536,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4721,-10.8,564,117,13.8,71.1,13.4,Operational
+IND-ARM-1537,Galwan - DBO,Carl Gustaf M4,Anti-Armor,3391,-1.4,1081,168,26.8,67.7,119.9,Service Due
+IND-ARM-1538,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5270,-6.3,835,160,22.0,71.0,19.3,Operational
+IND-ARM-1539,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4580,-2.2,544,55,9.4,87.2,36.7,Operational
+IND-ARM-1540,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5943,-15.1,1993,198,42.8,51.8,25.8,Critical Maintenance
+IND-ARM-1541,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,3986,-9.0,1171,82,22.5,78.6,50.7,Operational
+IND-ARM-1542,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4005,3.5,2697,17,25.5,95.9,48.9,Operational
+IND-ARM-1543,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4370,-5.6,1486,61,20.7,76.2,136.9,Operational
+IND-ARM-1544,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4212,-5.3,54,163,1.0,69.0,42.6,Operational
+IND-ARM-1545,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,5229,-8.8,537,176,23.9,61.4,40.9,Service Due
+IND-ARM-1546,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,6200,-11.0,966,49,18.8,73.2,47.5,Operational
+IND-ARM-1547,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,2900,-2.9,621,225,25.9,65.2,16.4,Service Due
+IND-ARM-1548,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4350,-1.7,1785,19,15.5,90.5,23.2,Operational
+IND-ARM-1549,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4516,6.5,1389,201,30.5,75.2,79.1,Service Due
+IND-ARM-1550,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4936,-5.1,5639,102,56.1,77.3,68.1,Critical Maintenance
+IND-ARM-1551,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,5494,-2.6,2415,105,34.6,86.5,21.6,Operational
+IND-ARM-1552,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,5117,-8.0,1166,9,13.6,75.9,50.9,Operational
+IND-ARM-1553,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,5319,-4.5,299,126,23.7,77.3,20.9,Operational
+IND-ARM-1554,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,3901,1.1,1695,91,17.0,84.3,70.6,Operational
+IND-ARM-1555,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3034,-1.6,2228,99,30.4,77.0,55.4,Operational
+IND-ARM-1556,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,4115,5.9,1704,232,37.3,62.9,110.5,Critical Maintenance
+IND-ARM-1557,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,3928,10.0,1086,208,28.0,77.3,43.7,Service Due
+IND-ARM-1558,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,5232,-6.9,65,154,17.8,72.4,46.6,Operational
+IND-ARM-1559,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,4818,-4.3,509,189,15.9,79.1,61.0,Operational
+IND-ARM-1560,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4922,-8.2,2364,105,21.8,69.2,36.0,Operational
+IND-ARM-1561,Galwan - DBO,AK-203 7.62mm,Small Arms,4044,-5.3,358,203,11.6,70.7,64.2,Operational
+IND-ARM-1562,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4009,0.3,2116,68,27.7,91.9,107.2,Operational
+IND-ARM-1563,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,3769,5.8,844,228,32.8,72.3,13.2,Service Due
+IND-ARM-1564,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5597,-13.6,2635,180,32.7,59.4,87.0,Critical Maintenance
+IND-ARM-1565,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4612,-0.0,531,237,23.6,63.7,60.1,Service Due
+IND-ARM-1566,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,5050,-11.5,3493,133,40.9,68.1,51.7,Critical Maintenance
+IND-ARM-1567,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,3726,-2.5,889,64,12.4,90.0,37.3,Operational
+IND-ARM-1568,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4847,-6.9,1705,193,35.6,68.8,73.1,Service Due
+IND-ARM-1569,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,6200,-11.3,1757,125,29.5,71.0,103.5,Service Due
+IND-ARM-1570,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,3691,-3.2,2706,113,35.0,79.5,58.3,Service Due
+IND-ARM-1571,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,3774,-7.6,304,179,7.2,61.6,21.2,Operational
+IND-ARM-1572,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,2900,3.9,434,206,19.3,66.0,18.1,Service Due
+IND-ARM-1573,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4684,-7.5,5433,131,64.0,64.4,108.6,Critical Maintenance
+IND-ARM-1574,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,4879,-2.8,1028,199,21.5,71.4,7.6,Service Due
+IND-ARM-1575,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,3240,-3.5,561,24,10.3,96.8,94.9,Operational
+IND-ARM-1576,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4953,0.0,1919,57,21.6,86.6,35.7,Operational
+IND-ARM-1577,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,5798,-6.1,1731,69,25.8,85.1,53.5,Operational
+IND-ARM-1578,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4051,3.1,21,77,4.3,87.3,3.6,Operational
+IND-ARM-1579,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4050,4.0,1115,46,20.9,84.9,118.9,Operational
+IND-ARM-1580,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4411,-11.9,3465,200,58.7,62.0,74.3,Critical Maintenance
+IND-ARM-1581,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,6200,-18.1,471,129,21.7,55.4,90.9,Service Due
+IND-ARM-1582,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,3716,-3.1,2230,86,24.3,76.2,25.3,Operational
+IND-ARM-1583,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,6200,-10.8,1531,187,28.6,61.5,100.3,Critical Maintenance
+IND-ARM-1584,Galwan - DBO,AK-203 7.62mm,Small Arms,5683,-4.0,1829,174,28.5,71.5,48.2,Service Due
+IND-ARM-1585,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4116,10.1,840,183,26.7,74.7,57.7,Service Due
+IND-ARM-1586,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,4555,-4.9,3446,46,34.7,89.3,83.6,Operational
+IND-ARM-1587,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,4424,4.1,242,220,14.8,69.4,24.1,Service Due
+IND-ARM-1588,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4711,-1.6,138,105,9.4,84.0,41.9,Operational
+IND-ARM-1589,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5953,-11.0,755,103,16.7,68.4,48.7,Operational
+IND-ARM-1590,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4628,-2.2,3218,159,44.4,68.0,73.8,Critical Maintenance
+IND-ARM-1591,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4092,7.3,10601,103,98.0,85.2,26.0,Critical Maintenance
+IND-ARM-1592,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,4596,1.1,310,80,9.2,82.4,40.2,Operational
+IND-ARM-1593,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,6197,-22.7,4204,14,32.0,72.0,32.0,Operational
+IND-ARM-1594,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4514,1.6,2797,173,34.9,80.0,141.9,Critical Maintenance
+IND-ARM-1595,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,3932,-0.4,1728,47,23.1,86.3,49.9,Operational
+IND-ARM-1596,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4255,-2.9,93,82,10.3,79.2,17.0,Operational
+IND-ARM-1597,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,3906,-19.3,402,194,15.5,51.5,22.8,Service Due
+IND-ARM-1598,Galwan - DBO,Carl Gustaf M4,Anti-Armor,5563,-6.4,609,23,11.6,93.2,47.9,Operational
+IND-ARM-1599,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4363,2.3,4107,173,48.7,76.0,115.9,Critical Maintenance
+IND-ARM-1600,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4857,-5.8,841,188,16.3,69.3,42.9,Operational
+IND-ARM-1601,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,3199,-2.6,361,165,23.1,80.8,46.2,Operational
+IND-ARM-1602,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3974,8.3,222,2,2.1,91.9,21.1,Operational
+IND-ARM-1603,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,5158,-3.9,1450,196,29.6,76.0,44.6,Service Due
+IND-ARM-1604,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,5429,-4.2,46,170,17.7,79.1,22.5,Operational
+IND-ARM-1605,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,3270,0.1,350,2,4.4,95.7,105.0,Operational
+IND-ARM-1606,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,3627,-6.0,83,194,10.3,62.7,134.2,Service Due
+IND-ARM-1607,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4479,-2.4,5,144,8.1,80.7,106.9,Operational
+IND-ARM-1608,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,3097,5.0,307,120,13.9,77.2,52.8,Operational
+IND-ARM-1609,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,3560,2.5,202,189,13.5,76.6,65.4,Operational
+IND-ARM-1610,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,3915,10.8,761,116,12.5,82.0,70.6,Operational
+IND-ARM-1611,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4695,-4.0,531,61,12.4,85.6,85.5,Operational
+IND-ARM-1612,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4185,-1.1,783,45,15.1,78.8,12.6,Operational
+IND-ARM-1613,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4675,-2.3,165,48,2.4,87.8,17.2,Operational
+IND-ARM-1614,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4514,-1.0,2148,162,30.2,78.7,28.8,Service Due
+IND-ARM-1615,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,3925,4.2,187,28,7.9,89.8,40.3,Operational
+IND-ARM-1616,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,6004,-17.0,1295,59,16.6,71.0,61.1,Operational
+IND-ARM-1617,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4199,-4.0,1480,193,24.1,62.3,29.6,Service Due
+IND-ARM-1618,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,5232,-9.9,983,150,18.6,74.0,141.5,Service Due
+IND-ARM-1619,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,5563,-15.0,581,132,21.8,64.9,39.8,Operational
+IND-ARM-1620,Siachen - Nubra,AK-203 7.62mm,Small Arms,3461,-3.7,1543,71,16.7,85.1,46.4,Operational
+IND-ARM-1621,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4786,-14.1,1177,96,18.8,75.1,45.7,Operational
+IND-ARM-1622,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4499,-3.8,5012,132,48.8,68.5,103.4,Critical Maintenance
+IND-ARM-1623,Arunachal - Tawang,AK-203 7.62mm,Small Arms,3197,5.5,2430,179,33.7,70.0,32.1,Service Due
+IND-ARM-1624,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,2900,8.5,2214,51,23.6,96.1,16.7,Operational
+IND-ARM-1625,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4865,-9.6,1735,105,28.7,71.7,81.0,Operational
+IND-ARM-1626,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4863,-7.5,1190,211,26.7,63.7,47.1,Service Due
+IND-ARM-1627,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4800,-9.9,423,85,7.6,71.5,64.5,Operational
+IND-ARM-1628,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,3572,14.5,151,24,2.4,96.6,33.5,Operational
+IND-ARM-1629,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,3623,7.3,2609,115,30.2,84.4,59.3,Operational
+IND-ARM-1630,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,2900,-4.5,662,193,25.7,64.5,8.4,Service Due
+IND-ARM-1631,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,3113,6.7,628,40,9.3,93.1,23.7,Operational
+IND-ARM-1632,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4748,-6.6,1735,105,26.6,69.5,81.9,Operational
+IND-ARM-1633,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4558,-2.7,5066,32,51.0,85.8,11.4,Operational
+IND-ARM-1634,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,6064,-15.0,2086,52,22.1,74.8,26.4,Operational
+IND-ARM-1635,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4670,2.1,487,100,3.2,83.0,48.3,Operational
+IND-ARM-1636,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4122,5.3,706,39,5.0,94.7,47.1,Operational
+IND-ARM-1637,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,3790,-4.8,7143,111,65.7,74.4,147.4,Critical Maintenance
+IND-ARM-1638,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,3933,12.4,1847,234,34.2,70.8,57.2,Critical Maintenance
+IND-ARM-1639,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,3611,4.0,1651,190,33.9,73.6,122.7,Service Due
+IND-ARM-1640,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4583,4.9,83,140,6.5,75.2,29.6,Operational
+IND-ARM-1641,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,6200,-19.1,9,113,8.4,70.0,19.9,Operational
+IND-ARM-1642,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4317,1.0,27,35,4.5,87.2,58.9,Operational
+IND-ARM-1643,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4436,-0.7,1337,21,11.9,91.5,30.5,Operational
+IND-ARM-1644,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4824,-5.4,168,223,17.1,66.3,67.1,Service Due
+IND-ARM-1645,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4009,-3.7,3563,220,47.0,53.7,145.4,Critical Maintenance
+IND-ARM-1646,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,3755,-6.9,1011,186,32.4,71.8,41.1,Service Due
+IND-ARM-1647,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4268,-6.6,113,144,13.6,67.0,40.2,Operational
+IND-ARM-1648,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,6164,-11.8,900,198,23.9,54.9,140.9,Service Due
+IND-ARM-1649,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4032,-0.1,1740,183,37.8,75.4,30.1,Service Due
+IND-ARM-1650,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,3466,12.4,971,58,17.9,86.2,101.7,Operational
+IND-ARM-1651,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,5029,-0.7,65,104,10.9,77.1,48.0,Operational
+IND-ARM-1652,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,3665,-7.3,8135,20,77.5,82.0,14.9,Critical Maintenance
+IND-ARM-1653,Galwan - DBO,SIG-716i 7.62mm,Small Arms,3505,5.1,586,30,1.0,88.2,4.3,Operational
+IND-ARM-1654,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,5358,-13.4,1003,99,14.3,70.9,244.0,Service Due
+IND-ARM-1655,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4753,-0.9,543,123,16.5,75.2,41.7,Operational
+IND-ARM-1656,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,5100,-8.6,1365,19,18.6,84.5,90.9,Operational
+IND-ARM-1657,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,5146,-1.8,1824,149,19.8,76.9,11.5,Operational
+IND-ARM-1658,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4336,-3.6,1118,139,18.5,78.6,74.2,Operational
+IND-ARM-1659,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,3697,4.4,341,145,16.3,87.0,26.4,Operational
+IND-ARM-1660,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4732,-17.7,121,71,7.3,64.0,64.6,Operational
+IND-ARM-1661,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4065,-6.0,7657,10,72.8,86.3,20.6,Service Due
+IND-ARM-1662,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4724,-7.8,16,65,9.0,73.0,56.5,Operational
+IND-ARM-1663,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4197,4.0,3357,126,41.6,84.4,17.8,Service Due
+IND-ARM-1664,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,5149,-1.7,278,197,20.6,65.7,141.3,Service Due
+IND-ARM-1665,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4224,-4.5,392,150,16.0,74.4,55.1,Operational
+IND-ARM-1666,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4411,-4.0,1633,87,22.0,79.1,49.3,Operational
+IND-ARM-1667,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,3929,-5.7,214,35,6.3,88.2,55.9,Operational
+IND-ARM-1668,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,3644,8.4,173,193,6.9,59.9,59.3,Operational
+IND-ARM-1669,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4915,-7.1,3164,191,46.6,57.1,47.3,Critical Maintenance
+IND-ARM-1670,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,3951,0.2,2776,48,30.5,93.0,24.2,Operational
+IND-ARM-1671,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,6200,-18.0,267,39,6.7,70.3,25.4,Operational
+IND-ARM-1672,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,3272,9.5,689,172,22.0,71.9,71.0,Service Due
+IND-ARM-1673,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,3243,11.8,1039,56,12.2,89.9,62.0,Operational
+IND-ARM-1674,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4264,-6.0,730,171,21.1,71.7,86.4,Service Due
+IND-ARM-1675,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4141,-6.3,280,47,6.9,83.8,14.8,Operational
+IND-ARM-1676,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,5726,-6.8,1350,233,32.5,62.4,68.1,Critical Maintenance
+IND-ARM-1677,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,5848,-12.8,421,183,21.5,55.4,107.2,Service Due
+IND-ARM-1678,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4167,1.9,1938,66,19.6,89.6,64.8,Operational
+IND-ARM-1679,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,5421,-9.6,1462,101,20.3,79.6,29.4,Operational
+IND-ARM-1680,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4885,-9.6,2788,117,32.3,67.6,27.8,Service Due
+IND-ARM-1681,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4254,-1.4,25,121,7.4,78.2,12.3,Operational
+IND-ARM-1682,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,6200,-15.7,1853,128,30.6,56.8,59.6,Service Due
+IND-ARM-1683,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4106,8.7,2212,189,38.4,75.0,49.5,Service Due
+IND-ARM-1684,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,3940,6.0,80,67,5.7,86.3,108.7,Operational
+IND-ARM-1685,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4274,-1.8,2238,208,31.6,69.1,30.9,Service Due
+IND-ARM-1686,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4980,0.8,1688,214,39.3,73.7,30.9,Critical Maintenance
+IND-ARM-1687,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4679,-4.7,4594,165,59.4,81.7,33.1,Critical Maintenance
+IND-ARM-1688,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,5280,-1.7,159,193,13.1,66.3,47.6,Service Due
+IND-ARM-1689,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,3513,-0.8,1020,35,5.9,97.0,79.8,Operational
+IND-ARM-1690,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5633,-4.9,367,99,12.3,82.8,38.1,Operational
+IND-ARM-1691,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4456,-16.5,1315,166,30.1,63.6,33.1,Service Due
+IND-ARM-1692,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4095,-5.3,762,27,12.0,91.3,32.3,Operational
+IND-ARM-1693,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,3951,1.7,2733,226,48.0,70.6,22.3,Critical Maintenance
+IND-ARM-1694,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4234,-1.5,678,21,1.9,91.1,75.2,Operational
+IND-ARM-1695,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,4449,-1.0,193,108,10.5,79.5,66.7,Operational
+IND-ARM-1696,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,3993,6.1,1289,203,29.2,73.4,91.2,Service Due
+IND-ARM-1697,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5081,-7.5,349,69,5.4,81.3,53.8,Operational
+IND-ARM-1698,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4370,-1.7,2166,212,38.8,69.2,199.1,Critical Maintenance
+IND-ARM-1699,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4457,-3.9,3249,22,36.3,83.6,56.0,Operational
+IND-ARM-1700,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,5765,-13.7,2129,162,34.0,51.5,32.3,Service Due
+IND-ARM-1701,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,3879,3.5,1641,18,15.4,92.9,77.9,Operational
+IND-ARM-1702,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4987,-7.0,496,235,24.4,58.2,38.2,Critical Maintenance
+IND-ARM-1703,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,5896,-10.8,2267,221,31.5,54.4,15.8,Critical Maintenance
+IND-ARM-1704,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,5549,-10.0,1387,217,29.0,60.6,148.1,Critical Maintenance
+IND-ARM-1705,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,3711,-2.8,6238,41,62.1,92.4,28.7,Service Due
+IND-ARM-1706,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4707,-4.7,5071,5,44.5,91.9,48.9,Operational
+IND-ARM-1707,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4663,-7.8,781,195,22.1,55.4,23.2,Service Due
+IND-ARM-1708,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,5446,-18.7,404,116,14.8,66.0,104.5,Operational
+IND-ARM-1709,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,3280,14.8,1425,188,31.5,77.2,116.0,Critical Maintenance
+IND-ARM-1710,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3597,-4.2,1532,160,30.5,63.0,37.4,Service Due
+IND-ARM-1711,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4893,1.5,2574,172,43.8,72.5,23.5,Service Due
+IND-ARM-1712,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3791,-0.7,626,48,13.8,89.6,27.0,Operational
+IND-ARM-1713,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4456,-10.1,239,37,8.3,84.5,134.8,Operational
+IND-ARM-1714,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4772,-9.9,1901,146,28.8,54.6,71.2,Service Due
+IND-ARM-1715,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,2900,6.7,1374,170,22.9,70.7,20.9,Service Due
+IND-ARM-1716,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,5265,-17.6,2891,104,30.9,62.7,20.3,Service Due
+IND-ARM-1717,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,3930,2.1,469,88,11.4,84.1,30.3,Operational
+IND-ARM-1718,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4822,-7.4,349,9,5.4,92.0,29.4,Operational
+IND-ARM-1719,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4806,-9.4,974,205,21.5,58.0,19.5,Service Due
+IND-ARM-1720,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,6200,-9.3,2765,145,32.7,63.6,22.5,Service Due
+IND-ARM-1721,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4387,-3.9,1418,38,21.2,87.7,4.4,Operational
+IND-ARM-1722,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4092,-0.8,491,56,1.0,94.9,39.4,Operational
+IND-ARM-1723,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4836,-12.3,1710,136,27.5,61.4,51.5,Service Due
+IND-ARM-1724,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4755,0.0,1739,129,25.3,87.3,116.4,Operational
+IND-ARM-1725,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4987,-3.9,1692,228,30.8,62.7,65.1,Service Due
+IND-ARM-1726,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,5350,-15.8,1670,108,17.8,64.4,61.7,Operational
+IND-ARM-1727,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4376,-1.3,1172,229,28.8,67.4,25.6,Service Due
+IND-ARM-1728,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,5404,-1.5,1288,51,21.8,77.9,106.7,Operational
+IND-ARM-1729,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4900,-2.6,759,192,26.1,66.1,59.8,Service Due
+IND-ARM-1730,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,3763,3.1,2414,80,26.7,84.1,19.3,Operational
+IND-ARM-1731,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4160,-3.5,145,194,20.1,60.6,77.1,Service Due
+IND-ARM-1732,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,3717,-2.0,755,107,10.0,81.4,75.3,Operational
+IND-ARM-1733,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4574,-13.9,4325,36,43.6,77.4,33.1,Service Due
+IND-ARM-1734,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3970,-6.2,902,187,15.5,74.5,55.7,Service Due
+IND-ARM-1735,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,5719,-12.7,1611,146,25.3,61.5,26.4,Operational
+IND-ARM-1736,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,5572,-15.9,1260,25,13.7,78.9,2.0,Operational
+IND-ARM-1737,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3502,13.6,9034,17,83.4,74.85,26.2,Critical Maintenance
+IND-ARM-1738,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,5048,-9.1,4905,209,61.4,58.2,22.9,Critical Maintenance
+IND-ARM-1739,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,5820,2.2,995,16,8.9,89.8,39.3,Operational
+IND-ARM-1740,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5284,-10.5,750,234,28.5,53.0,158.4,Critical Maintenance
+IND-ARM-1741,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4166,-2.2,2073,91,27.6,78.9,71.1,Operational
+IND-ARM-1742,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4767,-12.4,1101,117,12.4,69.5,94.0,Operational
+IND-ARM-1743,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4538,-14.6,2963,198,21.2,57.4,4.2,Critical Maintenance
+IND-ARM-1744,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,6200,-21.4,2717,73,39.9,57.2,33.7,Service Due
+IND-ARM-1745,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4219,3.7,459,39,11.9,94.2,57.5,Operational
+IND-ARM-1746,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4334,2.1,1437,216,24.4,70.3,105.0,Critical Maintenance
+IND-ARM-1747,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4113,-5.8,332,31,6.2,88.0,29.9,Operational
+IND-ARM-1748,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,5185,-8.9,2721,11,25.2,84.8,150.3,Operational
+IND-ARM-1749,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,3277,6.6,3044,231,48.6,66.6,7.3,Critical Maintenance
+IND-ARM-1750,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,4074,-2.8,262,202,12.3,69.1,24.3,Operational
+IND-ARM-1751,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4676,0.9,886,142,25.8,79.1,12.6,Operational
+IND-ARM-1752,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4232,0.7,348,17,6.2,95.0,40.0,Operational
+IND-ARM-1753,Siachen - Nubra,AK-203 7.62mm,Small Arms,4710,-9.0,4016,145,44.8,67.6,95.2,Critical Maintenance
+IND-ARM-1754,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4577,-4.3,280,149,16.5,67.6,70.4,Operational
+IND-ARM-1755,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4870,-11.1,1138,72,16.4,73.2,64.6,Operational
+IND-ARM-1756,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,3427,-6.7,86,21,1.0,90.7,19.0,Operational
+IND-ARM-1757,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,5085,-4.0,535,136,18.3,80.6,29.2,Operational
+IND-ARM-1758,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,3379,5.3,703,19,6.6,92.5,180.5,Operational
+IND-ARM-1759,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,3722,5.5,2294,18,22.2,97.9,13.2,Operational
+IND-ARM-1760,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,4489,-7.2,1008,99,14.2,74.4,62.6,Operational
+IND-ARM-1761,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,3298,7.1,3020,47,30.2,87.9,183.0,Operational
+IND-ARM-1762,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,5002,1.0,3736,136,49.6,68.5,18.8,Critical Maintenance
+IND-ARM-1763,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,5354,0.8,1006,195,23.8,73.9,156.2,Service Due
+IND-ARM-1764,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5124,-6.9,517,50,15.9,76.9,19.4,Operational
+IND-ARM-1765,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,3274,10.1,385,10,11.5,90.8,56.6,Operational
+IND-ARM-1766,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,3132,6.0,394,233,16.6,74.3,73.8,Service Due
+IND-ARM-1767,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,5626,-7.9,5010,143,59.5,66.1,17.3,Critical Maintenance
+IND-ARM-1768,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,2900,3.7,4676,154,54.3,72.3,116.2,Critical Maintenance
+IND-ARM-1769,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4502,1.5,178,50,13.7,89.6,28.8,Operational
+IND-ARM-1770,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4328,4.1,2302,187,40.1,79.3,32.8,Service Due
+IND-ARM-1771,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4638,-7.2,33,231,20.6,55.7,11.5,Service Due
+IND-ARM-1772,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3866,5.8,364,238,22.4,71.8,43.0,Service Due
+IND-ARM-1773,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4932,-5.9,6745,94,64.1,78.4,176.9,Critical Maintenance
+IND-ARM-1774,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,3891,-2.6,2151,23,19.4,80.1,75.7,Operational
+IND-ARM-1775,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4657,-19.3,272,61,5.6,70.8,52.2,Operational
+IND-ARM-1776,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4159,-10.1,4443,131,54.9,68.9,49.2,Critical Maintenance
+IND-ARM-1777,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,5601,-14.6,1307,141,21.2,61.0,43.1,Service Due
+IND-ARM-1778,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4265,-11.0,589,14,2.8,82.8,2.8,Operational
+IND-ARM-1779,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,3810,6.9,2071,13,15.7,99.8,60.1,Operational
+IND-ARM-1780,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,5345,-0.4,392,125,14.5,78.0,8.4,Operational
+IND-ARM-1781,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3939,-6.2,1929,53,18.4,89.7,59.4,Operational
+IND-ARM-1782,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,5021,-14.8,1552,6,21.2,74.6,45.5,Operational
+IND-ARM-1783,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,3457,2.8,430,66,8.4,99.5,36.4,Operational
+IND-ARM-1784,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4285,-5.4,1072,108,15.7,78.5,72.3,Operational
+IND-ARM-1785,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4154,4.4,69,175,16.0,80.5,77.7,Operational
+IND-ARM-1786,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,2953,0.7,4088,149,45.3,74.85,27.6,Service Due
+IND-ARM-1787,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,6200,-19.2,1665,197,36.6,52.2,62.5,Critical Maintenance
+IND-ARM-1788,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,5015,-14.0,10,75,8.2,67.2,135.0,Operational
+IND-ARM-1789,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4303,-12.3,422,118,9.5,72.9,20.9,Operational
+IND-ARM-1790,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4339,3.1,86,114,9.2,87.0,110.5,Operational
+IND-ARM-1791,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,3984,11.3,1458,157,27.1,74.85,66.3,Operational
+IND-ARM-1792,Galwan - DBO,AK-203 7.62mm,Small Arms,4915,-8.7,1863,199,36.3,56.4,60.9,Critical Maintenance
+IND-ARM-1793,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4280,3.2,5447,230,69.5,55.1,68.6,Critical Maintenance
+IND-ARM-1794,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,4642,-7.5,201,7,1.0,87.5,61.9,Operational
+IND-ARM-1795,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4694,2.2,285,239,16.4,72.0,37.3,Service Due
+IND-ARM-1796,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4570,-2.0,3248,199,43.8,71.5,87.6,Critical Maintenance
+IND-ARM-1797,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,4444,-7.2,2,39,1.0,78.5,24.0,Operational
+IND-ARM-1798,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4432,-3.9,1034,178,31.8,73.5,99.0,Service Due
+IND-ARM-1799,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,6200,-12.6,1624,117,22.5,64.4,105.5,Service Due
+IND-ARM-1800,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,5648,-1.4,3128,92,39.4,92.5,41.9,Operational
+IND-ARM-1801,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,3999,-0.8,341,123,13.5,82.7,169.9,Operational
+IND-ARM-1802,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4400,-4.2,550,29,4.9,83.6,30.2,Operational
+IND-ARM-1803,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,5074,-7.4,633,234,21.7,57.2,81.3,Critical Maintenance
+IND-ARM-1804,Galwan - DBO,SIG-716i 7.62mm,Small Arms,5989,-16.3,1442,115,25.4,58.7,77.1,Service Due
+IND-ARM-1805,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4234,0.6,146,50,3.2,90.8,56.7,Operational
+IND-ARM-1806,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4393,-11.3,1296,35,15.3,82.8,65.3,Operational
+IND-ARM-1807,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5566,-16.6,68,152,21.2,58.7,180.5,Service Due
+IND-ARM-1808,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4195,-4.6,575,111,15.1,76.4,106.1,Operational
+IND-ARM-1809,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,5051,-16.3,595,123,7.3,68.2,19.3,Operational
+IND-ARM-1810,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,5104,-6.7,3332,123,39.4,79.5,114.7,Service Due
+IND-ARM-1811,Siachen - Nubra,AK-203 7.62mm,Small Arms,4427,-6.3,5031,45,45.7,81.7,216.0,Service Due
+IND-ARM-1812,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4888,-8.5,714,36,9.3,78.3,48.8,Operational
+IND-ARM-1813,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,3483,-3.0,2535,235,40.6,72.7,185.4,Critical Maintenance
+IND-ARM-1814,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,3703,7.8,727,135,18.7,72.8,79.2,Operational
+IND-ARM-1815,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4348,-6.4,6171,17,52.6,95.3,204.3,Service Due
+IND-ARM-1816,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,3711,-7.8,150,187,19.2,67.7,12.4,Operational
+IND-ARM-1817,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4516,-7.1,2966,74,33.7,73.6,55.2,Operational
+IND-ARM-1818,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5476,-9.0,3493,87,39.3,66.3,16.9,Service Due
+IND-ARM-1819,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4254,-9.2,229,114,15.6,73.4,174.8,Operational
+IND-ARM-1820,Galwan - DBO,AK-203 7.62mm,Small Arms,5516,-10.5,1046,127,22.3,73.6,78.6,Operational
+IND-ARM-1821,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4980,-11.7,85,135,16.9,64.5,42.5,Operational
+IND-ARM-1822,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,5659,-17.5,142,173,22.9,54.6,70.3,Service Due
+IND-ARM-1823,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,3550,-0.4,2136,62,24.1,74.85,128.7,Operational
+IND-ARM-1824,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4029,-8.7,65,225,21.3,68.8,40.4,Service Due
+IND-ARM-1825,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,4726,-5.9,484,53,10.4,80.8,67.4,Operational
+IND-ARM-1826,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4138,7.0,255,209,23.4,68.9,40.3,Service Due
+IND-ARM-1827,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4928,-14.5,1483,98,20.1,70.8,153.4,Operational
+IND-ARM-1828,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4690,-8.4,1455,35,17.2,85.5,46.5,Operational
+IND-ARM-1829,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4672,-8.9,443,229,21.2,57.3,203.3,Critical Maintenance
+IND-ARM-1830,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4228,4.3,6789,173,70.8,82.2,101.3,Critical Maintenance
+IND-ARM-1831,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4885,-14.0,2672,86,30.5,75.9,40.9,Operational
+IND-ARM-1832,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,5060,-11.3,355,35,3.7,87.2,43.5,Operational
+IND-ARM-1833,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5029,-8.2,1390,201,21.2,55.3,29.5,Service Due
+IND-ARM-1834,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,4580,-6.8,1158,9,10.5,88.1,110.7,Operational
+IND-ARM-1835,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,5883,-17.9,179,13,5.3,71.9,88.1,Operational
+IND-ARM-1836,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,3998,4.8,2439,81,25.9,86.2,76.2,Operational
+IND-ARM-1837,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4050,2.4,199,131,11.7,77.4,28.7,Operational
+IND-ARM-1838,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,5150,-9.3,2182,54,20.7,76.1,49.9,Operational
+IND-ARM-1839,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4324,4.8,4095,50,37.6,89.2,56.3,Service Due
+IND-ARM-1840,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,5230,-12.1,6887,100,73.8,68.4,22.8,Critical Maintenance
+IND-ARM-1841,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,3764,-4.8,580,121,16.5,77.1,138.4,Operational
+IND-ARM-1842,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,5655,-11.6,153,78,1.5,73.1,19.7,Operational
+IND-ARM-1843,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,3880,-2.1,598,102,15.2,90.4,5.2,Operational
+IND-ARM-1844,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,5827,-9.2,7900,179,85.7,59.1,85.0,Critical Maintenance
+IND-ARM-1845,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5033,-8.1,1052,12,13.9,84.2,15.4,Operational
+IND-ARM-1846,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4380,-6.0,497,238,26.4,65.1,42.6,Service Due
+IND-ARM-1847,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,5147,-10.8,411,229,23.8,56.8,26.8,Service Due
+IND-ARM-1848,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,5623,-17.2,671,180,21.9,57.6,96.1,Service Due
+IND-ARM-1849,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4529,-7.5,524,60,8.0,77.3,48.2,Operational
+IND-ARM-1850,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,4691,-0.8,458,171,20.2,71.5,10.0,Operational
+IND-ARM-1851,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5509,-3.8,1781,188,28.8,67.8,92.8,Service Due
+IND-ARM-1852,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4510,-4.2,1197,129,16.1,74.9,24.3,Operational
+IND-ARM-1853,Siachen - Nubra,AK-203 7.62mm,Small Arms,3972,0.3,539,205,21.5,69.1,98.7,Service Due
+IND-ARM-1854,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5188,-3.4,744,207,25.9,76.9,82.4,Operational
+IND-ARM-1855,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4227,1.6,1319,59,15.2,89.4,52.1,Operational
+IND-ARM-1856,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4725,-1.8,550,217,19.0,65.5,85.5,Service Due
+IND-ARM-1857,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4407,-12.6,484,177,14.4,58.5,96.0,Service Due
+IND-ARM-1858,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,3962,4.8,856,119,16.1,82.1,59.1,Operational
+IND-ARM-1859,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,5056,-5.7,364,234,22.4,61.7,56.1,Critical Maintenance
+IND-ARM-1860,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4942,-12.8,2785,84,37.8,76.3,98.1,Service Due
+IND-ARM-1861,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4403,-2.8,1898,157,34.5,70.1,74.0,Service Due
+IND-ARM-1862,Galwan - DBO,Carl Gustaf M4,Anti-Armor,5525,-20.5,978,74,17.9,67.4,167.8,Operational
+IND-ARM-1863,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,5794,-16.2,1059,93,14.3,78.1,57.9,Operational
+IND-ARM-1864,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4089,-1.9,897,231,30.5,63.7,174.1,Critical Maintenance
+IND-ARM-1865,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4266,1.5,123,37,4.0,94.5,28.7,Operational
+IND-ARM-1866,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4580,-6.5,549,73,11.1,78.4,19.3,Operational
+IND-ARM-1867,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4611,-0.9,772,206,31.2,68.1,41.1,Service Due
+IND-ARM-1868,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4055,1.2,1236,77,20.8,87.2,61.2,Operational
+IND-ARM-1869,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4979,0.8,190,221,17.2,71.4,69.0,Service Due
+IND-ARM-1870,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4194,0.8,1217,213,30.4,74.7,14.6,Service Due
+IND-ARM-1871,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4116,4.2,1962,195,28.7,76.1,12.2,Service Due
+IND-ARM-1872,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,3841,-2.3,853,126,27.0,80.2,31.7,Operational
+IND-ARM-1873,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4032,-1.5,1729,112,19.2,68.2,75.8,Operational
+IND-ARM-1874,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,5152,-22.7,929,60,12.6,61.0,27.6,Operational
+IND-ARM-1875,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4841,-7.9,192,176,13.1,63.3,12.1,Operational
+IND-ARM-1876,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4221,-2.3,12000,95,98.0,80.0,104.5,Critical Maintenance
+IND-ARM-1877,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4395,0.4,1270,24,17.7,86.0,42.1,Operational
+IND-ARM-1878,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,5583,-18.5,10202,37,92.3,71.7,80.8,Critical Maintenance
+IND-ARM-1879,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4281,-2.9,598,32,21.2,90.1,109.0,Operational
+IND-ARM-1880,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4516,-5.7,95,15,1.0,92.6,34.7,Operational
+IND-ARM-1881,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,3277,9.4,1039,73,17.8,97.3,61.4,Operational
+IND-ARM-1882,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4295,-5.6,1129,5,12.9,86.4,50.6,Operational
+IND-ARM-1883,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5372,-0.8,545,184,18.5,70.2,44.2,Operational
+IND-ARM-1884,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,4819,-8.8,246,85,12.1,79.5,58.9,Operational
+IND-ARM-1885,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,3237,3.6,1508,93,16.9,74.85,81.6,Operational
+IND-ARM-1886,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4017,-2.7,286,220,23.6,64.4,164.1,Critical Maintenance
+IND-ARM-1887,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5495,-9.0,81,80,7.4,74.6,18.7,Operational
+IND-ARM-1888,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,6193,-12.8,332,78,9.0,68.9,15.9,Operational
+IND-ARM-1889,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4030,-3.7,435,38,3.2,93.0,106.0,Operational
+IND-ARM-1890,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,3477,-0.6,6231,88,67.8,83.2,35.3,Critical Maintenance
+IND-ARM-1891,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,3757,5.4,1106,217,28.7,72.3,42.2,Service Due
+IND-ARM-1892,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4550,-10.4,1266,120,19.6,68.7,33.1,Operational
+IND-ARM-1893,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5160,7.3,5153,40,53.6,94.3,293.9,Critical Maintenance
+IND-ARM-1894,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4917,-14.7,136,32,5.2,80.9,24.4,Operational
+IND-ARM-1895,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5061,-15.3,93,68,7.4,72.3,58.8,Operational
+IND-ARM-1896,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,4989,-7.4,721,187,18.2,68.4,67.2,Operational
+IND-ARM-1897,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4562,-13.5,133,92,1.0,64.8,50.2,Operational
+IND-ARM-1898,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4094,-2.7,1795,145,31.4,81.6,45.9,Service Due
+IND-ARM-1899,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,5238,-6.5,2506,55,28.6,78.9,70.3,Operational
+IND-ARM-1900,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5279,-5.7,5587,135,59.7,66.7,50.3,Critical Maintenance
+IND-ARM-1901,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4576,-8.8,37,190,18.6,67.1,21.2,Service Due
+IND-ARM-1902,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,3687,8.7,2093,5,23.4,91.5,17.7,Operational
+IND-ARM-1903,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4550,-4.7,841,231,24.4,56.2,119.6,Critical Maintenance
+IND-ARM-1904,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4753,-10.7,536,63,21.2,79.1,63.4,Operational
+IND-ARM-1905,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4405,-0.1,1387,43,14.8,88.2,18.9,Operational
+IND-ARM-1906,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,2900,-4.7,717,83,13.4,87.9,6.8,Operational
+IND-ARM-1907,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,5041,-18.7,7100,19,70.7,73.9,22.0,Critical Maintenance
+IND-ARM-1908,Galwan - DBO,SIG-716i 7.62mm,Small Arms,5886,-12.1,4843,42,44.1,82.5,30.0,Service Due
+IND-ARM-1909,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4150,2.4,1159,45,19.9,91.0,68.7,Operational
+IND-ARM-1910,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4944,4.7,19,63,8.5,87.3,75.3,Operational
+IND-ARM-1911,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4045,-11.6,3374,144,41.8,57.7,31.5,Critical Maintenance
+IND-ARM-1912,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4653,-17.1,1236,195,25.1,47.1,44.8,Service Due
+IND-ARM-1913,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4812,-9.7,4015,18,38.9,80.1,81.8,Service Due
+IND-ARM-1914,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4367,-6.5,2539,105,24.7,67.8,38.1,Service Due
+IND-ARM-1915,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4569,-0.3,239,98,8.8,84.5,129.8,Operational
+IND-ARM-1916,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,3455,0.3,4042,53,40.6,90.4,20.7,Operational
+IND-ARM-1917,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4672,-3.7,1488,4,11.7,84.6,66.0,Operational
+IND-ARM-1918,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3311,-0.1,811,228,26.5,74.2,102.3,Service Due
+IND-ARM-1919,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,6034,-9.1,2560,178,36.7,63.5,16.3,Service Due
+IND-ARM-1920,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,3594,-2.9,990,233,29.5,64.0,63.5,Critical Maintenance
+IND-ARM-1921,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4673,-16.2,377,151,21.4,61.1,14.6,Operational
+IND-ARM-1922,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,5220,-9.1,74,79,4.7,76.9,21.3,Operational
+IND-ARM-1923,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4102,-3.1,554,200,24.9,68.6,12.8,Service Due
+IND-ARM-1924,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4684,-2.5,93,168,12.9,78.9,58.6,Operational
+IND-ARM-1925,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5274,-5.3,1844,120,22.7,71.6,22.4,Operational
+IND-ARM-1926,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4431,-10.1,3017,189,36.6,63.3,25.3,Critical Maintenance
+IND-ARM-1927,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,3833,0.8,1218,194,23.8,73.9,73.5,Service Due
+IND-ARM-1928,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,5067,-8.6,4902,161,49.6,65.3,106.7,Critical Maintenance
+IND-ARM-1929,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,3637,3.4,3279,83,34.8,88.6,30.0,Operational
+IND-ARM-1930,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4346,7.1,248,85,10.3,82.5,205.7,Operational
+IND-ARM-1931,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,5192,-5.4,2076,216,35.6,62.9,127.4,Critical Maintenance
+IND-ARM-1932,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4160,-8.8,286,54,10.9,80.2,13.6,Operational
+IND-ARM-1933,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4345,-10.3,884,190,21.2,64.1,153.6,Critical Maintenance
+IND-ARM-1934,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4967,-3.6,1316,120,14.0,78.0,118.0,Operational
+IND-ARM-1935,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4909,-12.6,734,77,8.2,69.6,16.2,Operational
+IND-ARM-1936,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,3964,5.5,1916,51,21.1,93.3,34.2,Operational
+IND-ARM-1937,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,3431,0.5,1522,82,22.1,94.4,74.6,Operational
+IND-ARM-1938,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4845,-0.1,69,132,15.4,79.4,19.4,Operational
+IND-ARM-1939,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4484,2.1,200,223,20.0,73.1,45.1,Operational
+IND-ARM-1940,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4655,-2.9,195,47,3.4,84.1,104.7,Operational
+IND-ARM-1941,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4244,-4.2,260,163,10.9,75.8,53.4,Operational
+IND-ARM-1942,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,5091,-20.8,330,189,12.0,47.2,96.9,Service Due
+IND-ARM-1943,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4746,-3.5,1298,185,26.0,68.3,46.2,Service Due
+IND-ARM-1944,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4446,-1.9,42,6,1.0,90.3,78.4,Operational
+IND-ARM-1945,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,3440,7.0,3887,86,43.9,79.6,49.2,Service Due
+IND-ARM-1946,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,4839,2.4,229,2,11.9,97.5,67.0,Operational
+IND-ARM-1947,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4052,-3.4,1529,32,18.5,86.1,53.9,Operational
+IND-ARM-1948,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,3967,-1.9,556,112,20.6,87.1,6.2,Operational
+IND-ARM-1949,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,4100,-5.5,4699,70,48.1,86.8,64.2,Service Due
+IND-ARM-1950,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4199,-1.2,137,219,18.3,69.7,90.8,Service Due
+IND-ARM-1951,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4053,-6.6,210,136,13.7,69.2,25.1,Operational
+IND-ARM-1952,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4234,-14.3,862,15,4.3,80.9,18.5,Operational
+IND-ARM-1953,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4367,-9.2,257,26,6.0,81.4,46.2,Operational
+IND-ARM-1954,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,3679,7.6,109,156,16.0,85.6,68.6,Operational
+IND-ARM-1955,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4404,-13.6,2377,182,38.2,63.8,99.6,Critical Maintenance
+IND-ARM-1956,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5248,-16.3,8977,47,87.5,63.5,91.8,Critical Maintenance
+IND-ARM-1957,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4937,-7.2,332,198,11.6,62.9,18.9,Operational
+IND-ARM-1958,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4834,3.9,2299,140,27.9,76.2,48.6,Service Due
+IND-ARM-1959,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,4609,-2.1,3258,195,44.3,73.1,114.8,Critical Maintenance
+IND-ARM-1960,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,3895,0.1,192,236,21.0,65.8,95.2,Critical Maintenance
+IND-ARM-1961,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4212,-1.5,2389,113,29.1,85.3,39.7,Operational
+IND-ARM-1962,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,4750,-8.9,3006,142,40.7,68.1,23.7,Service Due
+IND-ARM-1963,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4597,-5.2,5655,212,72.3,63.5,37.5,Critical Maintenance
+IND-ARM-1964,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,4010,-2.4,694,206,21.2,65.7,7.7,Service Due
+IND-ARM-1965,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,4339,-0.7,895,126,19.1,82.8,18.7,Operational
+IND-ARM-1966,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,3625,6.3,3464,143,39.0,78.2,52.2,Service Due
+IND-ARM-1967,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4353,-2.3,245,128,15.3,80.8,5.9,Operational
+IND-ARM-1968,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4298,-3.3,3705,139,51.2,78.2,85.4,Service Due
+IND-ARM-1969,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4876,-12.7,378,112,9.0,67.1,73.9,Operational
+IND-ARM-1970,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,5417,-13.8,331,168,14.5,56.6,21.2,Operational
+IND-ARM-1971,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,6200,-13.7,3007,225,21.2,51.1,100.2,Critical Maintenance
+IND-ARM-1972,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3606,6.5,871,184,22.0,68.2,54.6,Service Due
+IND-ARM-1973,Siachen - Nubra,AK-203 7.62mm,Small Arms,4455,-9.6,325,205,18.1,59.6,127.6,Service Due
+IND-ARM-1974,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3072,1.5,281,205,14.6,77.1,13.5,Operational
+IND-ARM-1975,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4369,-7.5,2286,203,31.4,61.8,100.3,Critical Maintenance
+IND-ARM-1976,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4137,-4.5,1661,76,17.8,83.1,18.9,Operational
+IND-ARM-1977,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,5129,-2.2,2351,123,31.5,74.8,32.7,Operational
+IND-ARM-1978,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4984,-11.4,1558,114,29.5,82.8,76.7,Operational
+IND-ARM-1979,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,3799,3.6,111,125,1.0,79.4,18.7,Operational
+IND-ARM-1980,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,6200,-14.4,276,197,20.2,50.0,9.0,Service Due
+IND-ARM-1981,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,6128,-17.5,5362,178,53.7,56.9,38.4,Critical Maintenance
+IND-ARM-1982,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4582,-0.7,563,157,11.3,90.8,31.0,Operational
+IND-ARM-1983,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,3308,2.2,18,46,1.0,91.0,77.5,Operational
+IND-ARM-1984,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4627,-1.8,2,201,21.5,68.5,13.1,Service Due
+IND-ARM-1985,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4338,-8.8,3219,201,42.2,60.3,28.5,Critical Maintenance
+IND-ARM-1986,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,6056,-14.3,11993,195,98.0,53.5,79.1,Critical Maintenance
+IND-ARM-1987,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4721,-8.5,1365,224,24.7,64.4,13.4,Service Due
+IND-ARM-1988,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4691,0.1,1523,163,24.5,75.4,31.4,Operational
+IND-ARM-1989,Ladakh - Pangong Tso,Netra-V4 Recon UAV,Tactical UAV,4728,-1.3,159,210,14.5,71.0,57.2,Operational
+IND-ARM-1990,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3523,5.5,1163,9,6.1,98.4,42.3,Operational
+IND-ARM-1991,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4741,-2.3,483,73,9.1,81.1,71.6,Operational
+IND-ARM-1992,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4235,2.0,6934,83,65.1,88.3,53.8,Critical Maintenance
+IND-ARM-1993,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4441,-4.5,390,209,23.3,64.4,88.3,Service Due
+IND-ARM-1994,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,3272,6.0,1920,116,28.3,84.1,65.1,Operational
+IND-ARM-1995,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4255,-11.0,45,219,17.6,51.3,10.8,Service Due
+IND-ARM-1996,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,3914,5.8,291,222,23.9,69.5,19.1,Operational
+IND-ARM-1997,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4380,-6.0,404,213,16.8,59.2,30.2,Service Due
+IND-ARM-1998,Siachen - Nubra,AK-203 7.62mm,Small Arms,5214,-2.6,4493,229,63.6,58.4,3.5,Critical Maintenance
+IND-ARM-1999,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,4003,-0.2,555,216,24.4,71.4,96.0,Service Due
+IND-ARM-2000,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4100,-9.5,729,33,9.3,82.7,9.4,Operational
+IND-ARM-2001,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,5003,2.5,142,104,3.9,84.2,46.5,Operational
+IND-ARM-2002,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4850,-1.4,93,230,19.1,59.0,32.1,Service Due
+IND-ARM-2003,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4247,-2.6,3280,20,27.0,93.2,141.0,Operational
+IND-ARM-2004,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4648,-12.5,787,62,12.4,75.5,132.6,Operational
+IND-ARM-2005,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,3271,-10.6,722,95,6.8,73.9,36.4,Operational
+IND-ARM-2006,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5418,-2.8,1491,27,11.4,87.7,136.0,Operational
+IND-ARM-2007,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4337,-5.7,1000,121,24.6,66.5,80.0,Operational
+IND-ARM-2008,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,3912,2.3,346,144,17.7,76.9,97.3,Operational
+IND-ARM-2009,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,5931,-14.1,260,231,17.8,46.3,110.5,Critical Maintenance
+IND-ARM-2010,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4985,-22.7,195,184,16.0,52.8,75.6,Service Due
+IND-ARM-2011,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,5163,-8.9,1574,118,27.6,72.1,124.4,Service Due
+IND-ARM-2012,Siachen - Nubra,AK-203 7.62mm,Small Arms,3673,1.5,2452,202,34.1,68.4,4.1,Service Due
+IND-ARM-2013,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,4019,9.6,1060,14,17.2,91.8,39.9,Operational
+IND-ARM-2014,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4514,-10.4,6890,216,83.5,52.6,70.4,Critical Maintenance
+IND-ARM-2015,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3953,1.8,50,176,16.3,76.9,32.4,Operational
+IND-ARM-2016,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,5077,-12.1,69,107,9.2,70.8,65.8,Operational
+IND-ARM-2017,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,4999,-9.2,2271,183,38.8,64.5,160.7,Critical Maintenance
+IND-ARM-2018,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,5677,-10.1,1103,74,10.7,80.7,54.2,Operational
+IND-ARM-2019,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4765,-6.9,67,10,1.0,88.7,81.6,Operational
+IND-ARM-2020,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4171,0.7,235,109,14.2,91.6,45.8,Operational
+IND-ARM-2021,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,5074,0.9,553,236,22.9,66.4,47.5,Service Due
+IND-ARM-2022,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4440,-3.6,34,224,18.5,66.9,90.1,Service Due
+IND-ARM-2023,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4597,-12.8,230,32,5.8,78.8,46.6,Operational
+IND-ARM-2024,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,3812,-6.8,1462,154,20.7,64.2,2.0,Service Due
+IND-ARM-2025,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,4199,4.8,560,160,23.8,84.7,74.8,Operational
+IND-ARM-2026,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,3748,3.7,330,156,19.5,84.7,39.1,Operational
+IND-ARM-2027,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4467,-9.7,849,51,9.1,79.7,16.9,Operational
+IND-ARM-2028,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4384,-0.4,1052,106,10.9,83.7,43.4,Operational
+IND-ARM-2029,Arunachal - Tawang,SIG-716i 7.62mm,Small Arms,5090,-2.1,1225,37,22.9,86.0,143.6,Operational
+IND-ARM-2030,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,3492,14.4,458,198,22.9,68.8,45.6,Operational
+IND-ARM-2031,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,5523,-3.8,1632,239,30.2,61.2,60.7,Critical Maintenance
+IND-ARM-2032,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4476,-3.1,315,26,5.7,88.5,40.9,Operational
+IND-ARM-2033,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,3967,-8.6,152,151,19.6,63.9,71.3,Service Due
+IND-ARM-2034,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5020,-8.7,888,221,40.4,67.8,39.2,Critical Maintenance
+IND-ARM-2035,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,3455,3.7,1233,106,16.9,81.6,53.4,Operational
+IND-ARM-2036,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,4376,-8.1,1674,146,25.8,72.1,73.9,Service Due
+IND-ARM-2037,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,3621,0.5,3269,113,42.7,85.9,18.6,Service Due
+IND-ARM-2038,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4931,-4.4,1178,130,25.6,83.9,3.5,Operational
+IND-ARM-2039,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4226,-2.0,278,36,7.5,87.6,32.3,Operational
+IND-ARM-2040,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4049,2.6,768,131,13.9,83.8,104.7,Operational
+IND-ARM-2041,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,3954,-0.8,1291,165,24.2,82.4,15.1,Operational
+IND-ARM-2042,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4305,-4.6,8208,165,89.8,70.6,29.1,Critical Maintenance
+IND-ARM-2043,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4683,7.3,45,199,20.3,67.8,51.8,Operational
+IND-ARM-2044,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,3847,-7.7,1495,149,22.3,73.9,210.0,Service Due
+IND-ARM-2045,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4729,-2.3,3207,209,48.7,74.3,44.4,Critical Maintenance
+IND-ARM-2046,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,4159,-3.8,582,129,15.1,78.5,23.0,Operational
+IND-ARM-2047,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,3523,-12.4,1447,11,15.3,91.1,68.6,Operational
+IND-ARM-2048,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,4707,-8.7,2973,168,38.0,71.1,55.7,Service Due
+IND-ARM-2049,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,5289,-9.9,277,205,18.6,58.3,63.5,Service Due
+IND-ARM-2050,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4092,-0.9,2146,145,30.9,73.0,158.6,Critical Maintenance
+IND-ARM-2051,Siachen - Nubra,AK-203 7.62mm,Small Arms,5047,-7.6,125,22,3.7,87.8,14.5,Operational
+IND-ARM-2052,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,4142,-5.3,919,145,13.6,74.3,28.4,Operational
+IND-ARM-2053,Uttarakhand - Mana Pass,Netra-V4 Recon UAV,Tactical UAV,6200,-6.0,2613,3,21.6,88.0,81.6,Operational
+IND-ARM-2054,Uttarakhand - Mana Pass,ATGM Nag / Konkurs,Anti-Armor,5124,-11.7,155,13,2.0,80.4,36.6,Operational
+IND-ARM-2055,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,5768,-12.6,879,202,22.6,62.0,28.9,Service Due
+IND-ARM-2056,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,6102,-13.0,5291,174,66.5,62.0,39.7,Critical Maintenance
+IND-ARM-2057,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3880,3.6,365,192,18.6,74.1,84.4,Operational
+IND-ARM-2058,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4362,-6.2,950,201,30.1,71.1,166.5,Critical Maintenance
+IND-ARM-2059,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,2900,0.1,1989,12,19.9,74.85,24.2,Operational
+IND-ARM-2060,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5993,-12.8,44,93,6.5,66.6,79.5,Operational
+IND-ARM-2061,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,5706,-17.4,2924,238,47.8,49.2,108.5,Critical Maintenance
+IND-ARM-2062,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,3690,-2.9,480,205,21.2,66.6,64.5,Service Due
+IND-ARM-2063,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4712,-5.5,1696,125,22.6,73.8,75.2,Operational
+IND-ARM-2064,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4223,-3.6,122,169,21.2,73.0,56.7,Operational
+IND-ARM-2065,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4048,-11.5,1376,194,36.1,61.8,93.8,Critical Maintenance
+IND-ARM-2066,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,5709,-12.4,1070,183,27.1,54.2,71.3,Service Due
+IND-ARM-2067,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,3476,0.3,1110,23,9.7,96.8,152.7,Operational
+IND-ARM-2068,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4503,-6.3,2781,112,39.6,81.1,33.8,Service Due
+IND-ARM-2069,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,5239,-3.9,3758,183,53.2,79.3,68.2,Critical Maintenance
+IND-ARM-2070,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,4446,-7.5,2708,64,28.6,72.4,26.7,Operational
+IND-ARM-2071,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4245,6.9,1235,24,18.0,92.0,111.0,Operational
+IND-ARM-2072,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,4199,-0.3,109,145,12.7,77.1,58.2,Operational
+IND-ARM-2073,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,4330,-3.9,476,84,15.1,79.0,81.1,Operational
+IND-ARM-2074,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,3692,11.9,2157,79,20.7,86.5,213.3,Operational
+IND-ARM-2075,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,6200,-24.3,1920,200,35.0,37.5,65.3,Critical Maintenance
+IND-ARM-2076,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,5246,-12.2,917,94,13.2,80.2,34.1,Operational
+IND-ARM-2077,Ladakh - Pangong Tso,Carl Gustaf M4,Anti-Armor,3893,8.4,153,223,13.9,76.6,11.9,Operational
+IND-ARM-2078,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4388,0.1,4304,77,40.8,82.2,86.8,Service Due
+IND-ARM-2079,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4421,4.2,1372,166,27.5,80.0,106.3,Service Due
+IND-ARM-2080,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4778,-12.8,628,210,25.1,49.7,55.2,Service Due
+IND-ARM-2081,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4528,-12.6,3374,223,51.5,58.3,64.2,Critical Maintenance
+IND-ARM-2082,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4148,5.5,342,198,22.8,81.3,66.5,Service Due
+IND-ARM-2083,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4926,-8.6,7031,236,79.6,63.0,51.7,Critical Maintenance
+IND-ARM-2084,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5278,-10.6,415,197,21.2,67.8,45.0,Operational
+IND-ARM-2085,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3994,-8.3,572,202,21.7,54.6,10.8,Service Due
+IND-ARM-2086,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,3462,-4.7,333,155,14.8,64.0,85.5,Service Due
+IND-ARM-2087,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,3867,-4.0,609,229,22.9,56.6,36.4,Service Due
+IND-ARM-2088,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,2900,-1.0,3892,203,56.8,74.85,22.4,Critical Maintenance
+IND-ARM-2089,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,3877,0.5,625,96,14.5,82.8,76.6,Operational
+IND-ARM-2090,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4956,-5.2,4696,207,53.3,68.5,32.6,Critical Maintenance
+IND-ARM-2091,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4537,1.1,1543,144,26.1,78.9,69.1,Service Due
+IND-ARM-2092,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4009,-3.1,539,110,13.8,72.2,53.9,Operational
+IND-ARM-2093,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4587,-1.3,48,79,2.8,86.4,124.4,Operational
+IND-ARM-2094,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,4216,-0.6,267,63,8.9,86.1,26.7,Operational
+IND-ARM-2095,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,5121,-8.4,2140,41,23.2,93.0,24.6,Operational
+IND-ARM-2096,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4029,-2.7,6108,184,66.2,72.3,39.0,Critical Maintenance
+IND-ARM-2097,Arunachal - Tawang,Netra-V4 Recon UAV,Tactical UAV,4133,1.7,343,221,15.8,59.1,91.5,Service Due
+IND-ARM-2098,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,3384,-2.3,1045,92,20.5,81.4,8.8,Operational
+IND-ARM-2099,Galwan - DBO,ATGM Nag / Konkurs,Anti-Armor,4914,-7.2,443,206,20.5,61.5,73.7,Service Due
+IND-ARM-2100,Siachen - Nubra,Carl Gustaf M4,Anti-Armor,4344,-10.1,2453,219,36.5,56.7,8.6,Critical Maintenance
+IND-ARM-2101,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,4289,-9.8,3211,100,41.6,72.7,131.2,Critical Maintenance
+IND-ARM-2102,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5174,-12.7,3333,138,32.6,65.6,106.5,Service Due
+IND-ARM-2103,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,5157,-8.5,3501,62,32.7,78.4,38.6,Operational
+IND-ARM-2104,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,4924,-7.7,3834,204,49.0,57.8,71.0,Critical Maintenance
+IND-ARM-2105,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,4905,-0.8,3788,115,47.9,88.6,54.2,Service Due
+IND-ARM-2106,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4841,-4.0,2649,157,39.3,71.9,126.9,Critical Maintenance
+IND-ARM-2107,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,5511,-14.2,1169,75,15.6,71.2,23.9,Operational
+IND-ARM-2108,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4628,-2.7,43,162,12.0,69.6,99.7,Operational
+IND-ARM-2109,Sikkim - Nathu La,BEL Thermal Sight TI-4,Optics & Thermal,4104,-2.5,4418,227,61.8,63.0,29.8,Critical Maintenance
+IND-ARM-2110,Ladakh - Pangong Tso,ATGM Nag / Konkurs,Anti-Armor,6122,-18.4,138,42,2.2,65.3,13.6,Operational
+IND-ARM-2111,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,5556,-8.2,231,161,10.3,64.7,76.1,Operational
+IND-ARM-2112,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,3838,1.4,8586,139,87.6,82.9,51.3,Critical Maintenance
+IND-ARM-2113,Siachen - Nubra,M2 Browning .50 Cal,Heavy Weapons,4153,-6.7,1799,185,33.4,68.3,17.4,Service Due
+IND-ARM-2114,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4092,8.6,279,206,19.7,66.8,37.7,Service Due
+IND-ARM-2115,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5376,-11.6,847,123,22.5,77.1,17.3,Operational
+IND-ARM-2116,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4320,-4.2,2467,112,32.0,73.5,44.2,Service Due
+IND-ARM-2117,Ladakh - Pangong Tso,SIG-716i 7.62mm,Small Arms,4772,-5.8,5141,234,65.9,69.3,19.2,Critical Maintenance
+IND-ARM-2118,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,4327,-2.0,702,205,29.5,79.5,76.6,Service Due
+IND-ARM-2119,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,5355,-2.9,783,30,13.9,81.4,57.2,Operational
+IND-ARM-2120,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,3872,12.1,760,46,7.0,89.6,40.8,Operational
+IND-ARM-2121,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,4605,-11.1,2370,30,22.5,80.4,71.9,Operational
+IND-ARM-2122,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,4936,-8.6,1109,204,21.4,54.6,112.3,Service Due
+IND-ARM-2123,Sikkim - Nathu La,M2 Browning .50 Cal,Heavy Weapons,6197,-17.6,5264,111,62.9,71.9,73.4,Critical Maintenance
+IND-ARM-2124,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,5909,-16.3,430,204,23.8,57.0,108.2,Service Due
+IND-ARM-2125,Galwan - DBO,SIG-716i 7.62mm,Small Arms,4760,-11.8,4760,204,58.5,52.7,64.9,Critical Maintenance
+IND-ARM-2126,Siachen - Nubra,BEL Thermal Sight TI-4,Optics & Thermal,2900,2.3,1575,112,30.4,77.0,44.8,Operational
+IND-ARM-2127,Galwan - DBO,Negev NG7 LMG,Heavy Weapons,4715,4.9,601,36,10.6,90.6,43.3,Operational
+IND-ARM-2128,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4175,-1.7,968,152,20.7,75.5,51.5,Operational
+IND-ARM-2129,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,3896,-0.3,1280,218,31.7,71.3,47.7,Critical Maintenance
+IND-ARM-2130,Arunachal - Tawang,AK-203 7.62mm,Small Arms,4956,-10.6,1366,59,14.0,82.5,64.1,Operational
+IND-ARM-2131,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,3281,2.4,332,52,14.0,97.6,26.3,Operational
+IND-ARM-2132,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4181,-0.6,911,62,16.5,90.5,81.1,Operational
+IND-ARM-2133,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5638,-12.0,4581,34,46.1,83.2,34.7,Service Due
+IND-ARM-2134,Uttarakhand - Mana Pass,Negev NG7 LMG,Heavy Weapons,3744,-8.0,461,202,19.9,65.3,32.0,Service Due
+IND-ARM-2135,Siachen - Nubra,AK-203 7.62mm,Small Arms,4596,-2.6,4162,107,47.8,78.1,91.0,Critical Maintenance
+IND-ARM-2136,Siachen - Nubra,AK-203 7.62mm,Small Arms,4981,-4.8,586,227,22.0,64.6,65.2,Service Due
+IND-ARM-2137,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,3875,11.5,417,193,18.0,69.6,23.5,Service Due
+IND-ARM-2138,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,5489,-2.2,3474,19,43.6,89.5,49.4,Operational
+IND-ARM-2139,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,3809,1.6,1591,98,18.7,87.3,48.8,Operational
+IND-ARM-2140,Siachen - Nubra,SDR Tactical Radio Mk-II,Communications,4750,-8.6,2084,45,25.0,78.9,49.1,Operational
+IND-ARM-2141,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4079,-5.7,1378,142,26.1,63.0,107.6,Service Due
+IND-ARM-2142,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,5623,-0.8,3232,236,51.5,58.5,65.5,Critical Maintenance
+IND-ARM-2143,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4744,-6.4,4901,69,51.2,81.5,84.6,Service Due
+IND-ARM-2144,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,3721,-2.4,1449,64,14.6,86.4,59.2,Operational
+IND-ARM-2145,Galwan - DBO,Carl Gustaf M4,Anti-Armor,4274,-2.1,2514,67,28.8,87.0,62.1,Operational
+IND-ARM-2146,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5125,-12.9,3286,219,42.8,74.85,27.4,Critical Maintenance
+IND-ARM-2147,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4463,-10.4,41,227,19.7,48.5,89.5,Service Due
+IND-ARM-2148,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,3755,5.5,1584,17,22.6,85.1,75.8,Operational
+IND-ARM-2149,Sikkim - Nathu La,Carl Gustaf M4,Anti-Armor,5693,-13.0,264,132,12.2,63.9,63.7,Operational
+IND-ARM-2150,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,4736,-3.6,71,38,3.6,88.6,67.0,Operational
+IND-ARM-2151,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,4396,10.0,234,197,13.7,62.9,33.0,Operational
+IND-ARM-2152,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,4915,-11.2,1550,123,24.7,66.0,131.0,Service Due
+IND-ARM-2153,Sikkim - Nathu La,SIG-716i 7.62mm,Small Arms,4460,5.7,1928,184,29.1,73.8,96.9,Service Due
+IND-ARM-2154,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,4440,-11.4,988,74,16.3,69.3,59.0,Operational
+IND-ARM-2155,Uttarakhand - Mana Pass,SDR Tactical Radio Mk-II,Communications,3086,-7.5,7972,122,88.7,72.3,58.9,Critical Maintenance
+IND-ARM-2156,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,4048,-2.2,224,183,14.1,73.9,19.9,Operational
+IND-ARM-2157,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3335,0.5,3852,113,45.9,73.0,131.2,Critical Maintenance
+IND-ARM-2158,Ladakh - Pangong Tso,AK-203 7.62mm,Small Arms,4661,3.1,1814,164,32.4,81.5,15.8,Service Due
+IND-ARM-2159,Arunachal - Tawang,M2 Browning .50 Cal,Heavy Weapons,4048,-5.7,105,173,21.2,67.5,88.2,Service Due
+IND-ARM-2160,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4222,1.6,2450,176,32.7,75.0,59.9,Service Due
+IND-ARM-2161,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4353,-5.2,132,60,4.4,74.85,98.5,Operational
+IND-ARM-2162,Uttarakhand - Mana Pass,Carl Gustaf M4,Anti-Armor,5902,-9.1,1017,98,22.8,73.5,40.4,Operational
+IND-ARM-2163,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4536,-6.7,1037,188,26.1,69.3,41.1,Service Due
+IND-ARM-2164,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4349,-11.8,48,49,4.6,74.9,75.7,Operational
+IND-ARM-2165,Sikkim - Nathu La,Negev NG7 LMG,Heavy Weapons,4490,1.5,2081,22,20.3,92.8,58.3,Operational
+IND-ARM-2166,Sikkim - Nathu La,SDR Tactical Radio Mk-II,Communications,5601,-5.4,1250,30,21.2,81.1,65.0,Operational
+IND-ARM-2167,Siachen - Nubra,SIG-716i 7.62mm,Small Arms,5590,-6.6,3840,65,39.3,84.9,22.5,Service Due
+IND-ARM-2168,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4547,-10.0,897,138,17.2,69.3,34.5,Operational
+IND-ARM-2169,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,6200,-10.7,3490,13,30.9,71.8,34.9,Operational
+IND-ARM-2170,Galwan - DBO,BEL Thermal Sight TI-4,Optics & Thermal,4143,2.5,1078,60,14.3,87.7,196.8,Operational
+IND-ARM-2171,Galwan - DBO,SDR Tactical Radio Mk-II,Communications,4759,0.9,838,15,6.2,90.4,23.0,Operational
+IND-ARM-2172,Galwan - DBO,Netra-V4 Recon UAV,Tactical UAV,4266,0.9,569,111,15.9,83.5,36.3,Operational
+IND-ARM-2173,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,4473,-12.4,1331,23,11.8,79.1,79.3,Operational
+IND-ARM-2174,Arunachal - Tawang,Carl Gustaf M4,Anti-Armor,5252,-4.0,278,126,6.5,67.3,68.9,Operational
+IND-ARM-2175,Ladakh - Pangong Tso,SDR Tactical Radio Mk-II,Communications,3021,1.3,2126,148,26.6,79.1,68.3,Service Due
+IND-ARM-2176,Galwan - DBO,SIG-716i 7.62mm,Small Arms,3617,-8.9,921,57,9.5,73.0,26.5,Operational
+IND-ARM-2177,Galwan - DBO,AK-203 7.62mm,Small Arms,4711,-8.0,1939,79,25.8,73.8,114.6,Service Due
+IND-ARM-2178,Uttarakhand - Mana Pass,BEL Thermal Sight TI-4,Optics & Thermal,4481,-1.7,1635,26,15.4,89.8,55.2,Operational
+IND-ARM-2179,Siachen - Nubra,ATGM Nag / Konkurs,Anti-Armor,3865,-7.0,1211,236,32.3,59.2,80.4,Critical Maintenance
+IND-ARM-2180,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4502,-1.9,1602,32,14.6,95.2,48.7,Operational
+IND-ARM-2181,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,3744,1.5,2436,143,27.7,79.6,81.1,Service Due
+IND-ARM-2182,Uttarakhand - Mana Pass,AK-203 7.62mm,Small Arms,3981,1.8,1737,206,32.5,67.3,41.9,Service Due
+IND-ARM-2183,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,3941,-5.3,825,179,19.2,67.4,69.2,Service Due
+IND-ARM-2184,Ladakh - Pangong Tso,M2 Browning .50 Cal,Heavy Weapons,5196,3.9,220,57,1.0,85.5,40.7,Operational
+IND-ARM-2185,Galwan - DBO,M2 Browning .50 Cal,Heavy Weapons,3503,0.2,2261,201,37.2,70.7,58.0,Critical Maintenance
+IND-ARM-2186,Ladakh - Pangong Tso,Negev NG7 LMG,Heavy Weapons,3713,0.3,776,189,14.7,78.8,28.4,Service Due
+IND-ARM-2187,Uttarakhand - Mana Pass,SIG-716i 7.62mm,Small Arms,4989,-15.1,1458,124,26.3,65.9,59.6,Service Due
+IND-ARM-2188,Arunachal - Tawang,BEL Thermal Sight TI-4,Optics & Thermal,5876,-13.2,3667,143,35.1,63.2,81.7,Critical Maintenance
+IND-ARM-2189,Galwan - DBO,AK-203 7.62mm,Small Arms,4337,5.2,3741,103,42.5,79.8,33.9,Service Due
+IND-ARM-2190,Arunachal - Tawang,ATGM Nag / Konkurs,Anti-Armor,3501,-4.7,717,237,29.7,60.2,110.6,Critical Maintenance
+IND-ARM-2191,Sikkim - Nathu La,Netra-V4 Recon UAV,Tactical UAV,3962,-6.0,579,37,7.6,80.5,30.0,Operational
+IND-ARM-2192,Arunachal - Tawang,SDR Tactical Radio Mk-II,Communications,4617,-2.7,3966,141,43.1,70.3,35.4,Critical Maintenance
+IND-ARM-2193,Ladakh - Pangong Tso,BEL Thermal Sight TI-4,Optics & Thermal,4228,4.8,1119,4,12.7,94.2,28.6,Operational
+IND-ARM-2194,Arunachal - Tawang,Negev NG7 LMG,Heavy Weapons,4037,-0.3,1604,77,18.5,88.1,27.8,Operational
+IND-ARM-2195,Sikkim - Nathu La,ATGM Nag / Konkurs,Anti-Armor,4407,-6.4,2168,117,31.1,73.4,51.6,Service Due
+IND-ARM-2196,Uttarakhand - Mana Pass,M2 Browning .50 Cal,Heavy Weapons,4424,-14.8,7,122,2.4,63.3,69.4,Operational
+IND-ARM-2197,Sikkim - Nathu La,AK-203 7.62mm,Small Arms,3218,6.6,8437,67,77.5,88.7,39.8,Critical Maintenance
+IND-ARM-2198,Siachen - Nubra,Netra-V4 Recon UAV,Tactical UAV,4986,-11.8,663,119,11.3,65.3,39.6,Operational
+IND-ARM-2199,Siachen - Nubra,Negev NG7 LMG,Heavy Weapons,3425,10.3,71,28,1.4,94.6,30.1,Operational

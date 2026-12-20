@@ -170,3 +170,5 @@ Thumbs.db
 *.swp
 *.swo
 *~
+# Runtime SQLite DB
+yodavi_c2.db

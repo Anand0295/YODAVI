@@ -1,0 +1,357 @@
+#!/usr/bin/env python3
+"""
+Create EDA.ipynb following anand-ml-style (granular one-step-per-cell splitting).
+"""
+
+import json
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+
+def code_cell(source: str) -> dict:
+    lines = [line + "\n" for line in source.strip().split("\n")]
+    if lines:
+        lines[-1] = lines[-1].rstrip("\n")
+    return {
+        "cell_type": "code",
+        "execution_count": None,
+        "metadata": {},
+        "outputs": [],
+        "source": lines,
+    }
+
+
+cells = [
+    # 1. Imports only
+    code_cell(
+        """
+import os
+os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+os.environ["OMP_NUM_THREADS"] = "1"
+
+import pickle
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+import sklearn
+from sklearn import set_config
+from sklearn.model_selection import train_test_split
+from sklearn.compose import ColumnTransformer
+from sklearn.pipeline import Pipeline
+from sklearn.impute import SimpleImputer
+from sklearn.preprocessing import StandardScaler, OneHotEncoder, LabelEncoder
+from sklearn.linear_model import LogisticRegression
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import (
+    accuracy_score,
+    precision_score,
+    recall_score,
+    f1_score,
+    confusion_matrix,
+    classification_report,
+)
+from xgboost import XGBClassifier
+"""
+    ),
+    # 2. Load datasets
+    code_cell(
+        """
+patrol_df = pd.read_csv("data/patrol_routes_himalaya.csv")
+patrol_df
+"""
+    ),
+    code_cell(
+        """
+weapons_df = pd.read_csv("data/weapons_inventory_himalaya.csv")
+weapons_df
+"""
+    ),
+    # 3. Patrol inspection cells
+    code_cell("patrol_df.head()"),
+    code_cell("patrol_df.tail()"),
+    code_cell("patrol_df.info()"),
+    code_cell("patrol_df.isnull().sum()"),
+    code_cell("patrol_df = patrol_df.drop_duplicates()\npatrol_df.shape"),
+    code_cell("patrol_df.describe()"),
+    # 4. Weapons inspection cells
+    code_cell("weapons_df.head()"),
+    code_cell("weapons_df.info()"),
+    code_cell("weapons_df.isnull().sum()"),
+    code_cell("weapons_df = weapons_df.drop_duplicates()\nweapons_df.shape"),
+    code_cell("weapons_df.describe()"),
+    # 5. One chart per cell
+    code_cell(
+        """
+plt.figure(figsize=(8, 5))
+sns.countplot(data=patrol_df, x="patrol_feasibility", order=["Optimal", "Caution", "High Risk"])
+plt.title("Himalayan Patrol Feasibility Distribution")
+plt.tight_layout()
+plt.show()
+"""
+    ),
+    code_cell(
+        """
+plt.figure(figsize=(8, 5))
+sns.boxplot(data=patrol_df, x="patrol_feasibility", y="elevation_m", order=["Optimal", "Caution", "High Risk"])
+plt.title("Elevation vs Patrol Feasibility")
+plt.tight_layout()
+plt.show()
+"""
+    ),
+    code_cell(
+        """
+plt.figure(figsize=(8, 5))
+sns.scatterplot(data=patrol_df, x="snowfall_cm", y="avalanche_index", hue="patrol_feasibility", alpha=0.65)
+plt.title("Snowfall vs Avalanche Index by Feasibility")
+plt.tight_layout()
+plt.show()
+"""
+    ),
+    code_cell(
+        """
+plt.figure(figsize=(8, 5))
+sns.countplot(data=weapons_df, x="service_status", order=["Operational", "Service Due", "Critical Maintenance"])
+plt.title("Weapons & Inventory Service Status Distribution")
+plt.tight_layout()
+plt.show()
+"""
+    ),
+    code_cell(
+        """
+plt.figure(figsize=(8, 5))
+sns.boxplot(data=weapons_df, x="service_status", y="barrel_wear_pct", order=["Operational", "Service Due", "Critical Maintenance"])
+plt.title("Barrel Wear Percentage vs Service Status")
+plt.tight_layout()
+plt.show()
+"""
+    ),
+    # 6. Normalize & Clean
+    code_cell(
+        """
+patrol_num_cols = [
+    "elevation_m", "slope_deg", "temp_c", "wind_kmh",
+    "snowfall_cm", "visibility_km", "avalanche_index", "distance_km"
+]
+patrol_cat_cols = ["sector", "terrain_type"]
+
+for col in patrol_num_cols:
+    patrol_df[col] = pd.to_numeric(patrol_df[col], errors="coerce")
+for col in patrol_cat_cols:
+    patrol_df[col] = patrol_df[col].astype("object")
+patrol_df["patrol_feasibility"] = patrol_df["patrol_feasibility"].astype("object")
+"""
+    ),
+    code_cell(
+        """
+weapons_num_cols = [
+    "altitude_m", "ambient_temp_c", "rounds_fired", "days_since_service",
+    "barrel_wear_pct", "cold_battery_health_pct", "moisture_exposure_hrs"
+]
+weapons_cat_cols = ["sector", "weapon_system", "category"]
+
+for col in weapons_num_cols:
+    weapons_df[col] = pd.to_numeric(weapons_df[col], errors="coerce")
+for col in weapons_cat_cols:
+    weapons_df[col] = weapons_df[col].astype("object")
+weapons_df["service_status"] = weapons_df["service_status"].astype("object")
+"""
+    ),
+    # 7. Patrol ML Pipeline
+    code_cell(
+        """
+X_patrol = patrol_df[patrol_num_cols + patrol_cat_cols]
+le_patrol = LabelEncoder()
+y_patrol = le_patrol.fit_transform(patrol_df["patrol_feasibility"])
+
+Xp_train, Xp_test, yp_train, yp_test = train_test_split(
+    X_patrol, y_patrol, test_size=0.3, random_state=42, stratify=y_patrol
+)
+"""
+    ),
+    code_cell(
+        """
+set_config(display="diagram")
+patrol_preprocessor = ColumnTransformer(
+    transformers=[
+        ("num", Pipeline([("imputer", SimpleImputer(strategy="median")), ("scaler", StandardScaler())]), patrol_num_cols),
+        ("cat", Pipeline([("imputer", SimpleImputer(strategy="most_frequent")), ("ohe", OneHotEncoder(handle_unknown="ignore"))]), patrol_cat_cols),
+    ]
+)
+patrol_preprocessor
+"""
+    ),
+    code_cell(
+        """
+patrol_candidates = {
+    "LogisticRegression": LogisticRegression(max_iter=1000, random_state=42),
+    "RandomForestClassifier": RandomForestClassifier(n_estimators=180, random_state=42),
+    "XGBClassifier": XGBClassifier(n_estimators=180, max_depth=5, learning_rate=0.08, eval_metric="mlogloss", random_state=42),
+}
+
+patrol_results = {}
+best_patrol_name, best_patrol_f1, best_patrol_pipe = None, -1.0, None
+
+for name, clf in patrol_candidates.items():
+    pipe = Pipeline([("preprocessor", patrol_preprocessor), ("classifier", clf)])
+    pipe.fit(Xp_train, yp_train)
+    preds = pipe.predict(Xp_test)
+    metrics = {
+        "accuracy": float(accuracy_score(yp_test, preds)),
+        "precision": float(precision_score(yp_test, preds, average="weighted")),
+        "recall": float(recall_score(yp_test, preds, average="weighted")),
+        "f1": float(f1_score(yp_test, preds, average="weighted")),
+    }
+    patrol_results[name] = metrics
+    print(name, metrics)
+    if metrics["f1"] > best_patrol_f1:
+        best_patrol_f1 = metrics["f1"]
+        best_patrol_name = name
+        best_patrol_pipe = pipe
+"""
+    ),
+    code_cell(
+        """
+yp_pred = best_patrol_pipe.predict(Xp_test)
+print("Best Patrol Model:", best_patrol_name)
+print(classification_report(yp_test, yp_pred, target_names=le_patrol.classes_))
+"""
+    ),
+    code_cell(
+        """
+plt.figure(figsize=(6, 4))
+cm_patrol = confusion_matrix(yp_test, yp_pred)
+sns.heatmap(cm_patrol, annot=True, fmt="d", cmap="Blues", xticklabels=le_patrol.classes_, yticklabels=le_patrol.classes_)
+plt.title(f"Patrol Feasibility Confusion Matrix ({best_patrol_name})")
+plt.tight_layout()
+plt.show()
+"""
+    ),
+    # 8. Weapons Service Prediction ML Pipeline
+    code_cell(
+        """
+X_weapons = weapons_df[weapons_num_cols + weapons_cat_cols]
+le_weapons = LabelEncoder()
+y_weapons = le_weapons.fit_transform(weapons_df["service_status"])
+
+Xw_train, Xw_test, yw_train, yw_test = train_test_split(
+    X_weapons, y_weapons, test_size=0.3, random_state=42, stratify=y_weapons
+)
+"""
+    ),
+    code_cell(
+        """
+weapons_preprocessor = ColumnTransformer(
+    transformers=[
+        ("num", Pipeline([("imputer", SimpleImputer(strategy="median")), ("scaler", StandardScaler())]), weapons_num_cols),
+        ("cat", Pipeline([("imputer", SimpleImputer(strategy="most_frequent")), ("ohe", OneHotEncoder(handle_unknown="ignore"))]), weapons_cat_cols),
+    ]
+)
+weapons_preprocessor
+"""
+    ),
+    code_cell(
+        """
+weapons_candidates = {
+    "LogisticRegression": LogisticRegression(max_iter=1000, random_state=42),
+    "RandomForestClassifier": RandomForestClassifier(n_estimators=180, random_state=42),
+    "XGBClassifier": XGBClassifier(n_estimators=180, max_depth=5, learning_rate=0.08, eval_metric="mlogloss", random_state=42),
+}
+
+weapons_results = {}
+best_weapons_name, best_weapons_f1, best_weapons_pipe = None, -1.0, None
+
+for name, clf in weapons_candidates.items():
+    pipe = Pipeline([("preprocessor", weapons_preprocessor), ("classifier", clf)])
+    pipe.fit(Xw_train, yw_train)
+    preds = pipe.predict(Xw_test)
+    metrics = {
+        "accuracy": float(accuracy_score(yw_test, preds)),
+        "precision": float(precision_score(yw_test, preds, average="weighted")),
+        "recall": float(recall_score(yw_test, preds, average="weighted")),
+        "f1": float(f1_score(yw_test, preds, average="weighted")),
+    }
+    weapons_results[name] = metrics
+    print(name, metrics)
+    if metrics["f1"] > best_weapons_f1:
+        best_weapons_f1 = metrics["f1"]
+        best_weapons_name = name
+        best_weapons_pipe = pipe
+"""
+    ),
+    code_cell(
+        """
+yw_pred = best_weapons_pipe.predict(Xw_test)
+print("Best Weapons Model:", best_weapons_name)
+print(classification_report(yw_test, yw_pred, target_names=le_weapons.classes_))
+"""
+    ),
+    code_cell(
+        """
+plt.figure(figsize=(6, 4))
+cm_weapons = confusion_matrix(yw_test, yw_pred)
+sns.heatmap(cm_weapons, annot=True, fmt="d", cmap="Oranges", xticklabels=le_weapons.classes_, yticklabels=le_weapons.classes_)
+plt.title(f"Weapons Service Confusion Matrix ({best_weapons_name})")
+plt.tight_layout()
+plt.show()
+"""
+    ),
+    # 9. Export cleaned CSVs and pickle bundle
+    code_cell(
+        """
+patrol_clean = patrol_df.copy()
+for col in patrol_num_cols:
+    patrol_clean[col] = patrol_clean[col].fillna(patrol_clean[col].median())
+patrol_clean.to_csv("cleaned_patrol_routes.csv", index=False)
+
+weapons_clean = weapons_df.copy()
+for col in weapons_num_cols:
+    weapons_clean[col] = weapons_clean[col].fillna(weapons_clean[col].median())
+weapons_clean.to_csv("cleaned_weapons_inventory.csv", index=False)
+"""
+    ),
+    code_cell(
+        """
+bundle = {
+    "sklearn_version": sklearn.__version__,
+    "patrol_model": best_patrol_pipe,
+    "patrol_model_name": best_patrol_name,
+    "patrol_classes": list(le_patrol.classes_),
+    "patrol_features": patrol_num_cols + patrol_cat_cols,
+    "patrol_metrics": patrol_results,
+    "weapons_model": best_weapons_pipe,
+    "weapons_model_name": best_weapons_name,
+    "weapons_classes": list(le_weapons.classes_),
+    "weapons_features": weapons_num_cols + weapons_cat_cols,
+    "weapons_metrics": weapons_results,
+}
+
+with open("yodavi_models.pkl", "wb") as f:
+    pickle.dump(bundle, f)
+
+print("Saved yodavi_models.pkl, cleaned_patrol_routes.csv, cleaned_weapons_inventory.csv")
+"""
+    ),
+]
+
+notebook = {
+    "cells": cells,
+    "metadata": {
+        "kernelspec": {
+            "display_name": "Python 3",
+            "language": "python",
+            "name": "python3",
+        },
+        "language_info": {
+            "name": "python",
+            "version": "3.10",
+        },
+    },
+    "nbformat": 4,
+    "nbformat_minor": 5,
+}
+
+out_path = BASE_DIR / "EDA.ipynb"
+out_path.write_text(json.dumps(notebook, indent=2), encoding="utf-8")
+print(f"Wrote {out_path}")
