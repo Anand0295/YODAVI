@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-Create EDA.ipynb following anand-ml-style (granular one-step-per-cell splitting).
+Create EDA.ipynb using real downloaded datasets:
+- data/himalayan_expeditions.csv + data/himalayan_peaks.csv (TidyTuesday / Himalayan Database)
+- data/ai4i2020_maintenance.csv (UCI AI4I 2020 Predictive Maintenance Dataset)
 """
 
 import json
@@ -23,7 +25,6 @@ def code_cell(source: str) -> dict:
 
 
 cells = [
-    # 1. Imports only
     code_cell(
         """
 import os
@@ -55,38 +56,68 @@ from sklearn.metrics import (
 from xgboost import XGBClassifier
 """
     ),
-    # 2. Load datasets
     code_cell(
         """
-patrol_df = pd.read_csv("data/patrol_routes_himalaya.csv")
+expeditions_df = pd.read_csv("data/himalayan_expeditions.csv")
+peaks_df = pd.read_csv("data/himalayan_peaks.csv")
+patrol_df = expeditions_df.merge(
+    peaks_df[["peak_id", "height_metres", "climbing_status"]],
+    on="peak_id",
+    how="left",
+)
 patrol_df
 """
     ),
     code_cell(
         """
-weapons_df = pd.read_csv("data/weapons_inventory_himalaya.csv")
+weapons_df = pd.read_csv("data/ai4i2020_maintenance.csv")
 weapons_df
 """
     ),
-    # 3. Patrol inspection cells
     code_cell("patrol_df.head()"),
     code_cell("patrol_df.tail()"),
     code_cell("patrol_df.info()"),
     code_cell("patrol_df.isnull().sum()"),
     code_cell("patrol_df = patrol_df.drop_duplicates()\npatrol_df.shape"),
     code_cell("patrol_df.describe()"),
-    # 4. Weapons inspection cells
     code_cell("weapons_df.head()"),
     code_cell("weapons_df.info()"),
     code_cell("weapons_df.isnull().sum()"),
     code_cell("weapons_df = weapons_df.drop_duplicates()\nweapons_df.shape"),
     code_cell("weapons_df.describe()"),
-    # 5. One chart per cell
+    code_cell(
+        """
+def map_feasibility(reason: object) -> str:
+    s = str(reason)
+    if "Success" in s:
+        return "Optimal"
+    if any(k in s for k in ["Bad weather", "Bad conditions", "Illness", "Accident", "too difficult"]):
+        return "High Risk"
+    return "Caution"
+
+patrol_df["patrol_feasibility"] = patrol_df["termination_reason"].apply(map_feasibility)
+patrol_df["oxygen_used"] = patrol_df["oxygen_used"].astype(str)
+patrol_df["season"] = patrol_df["season"].astype("object")
+"""
+    ),
+    code_cell(
+        """
+def map_service_status(row: pd.Series) -> str:
+    if row["Machine failure"] == 1:
+        return "Critical Maintenance"
+    if row["Tool wear [min]"] >= 180:
+        return "Service Due"
+    return "Operational"
+
+weapons_df["service_status"] = weapons_df.apply(map_service_status, axis=1)
+weapons_df["Type"] = weapons_df["Type"].astype("object")
+"""
+    ),
     code_cell(
         """
 plt.figure(figsize=(8, 5))
 sns.countplot(data=patrol_df, x="patrol_feasibility", order=["Optimal", "Caution", "High Risk"])
-plt.title("Himalayan Patrol Feasibility Distribution")
+plt.title("Himalayan Expeditions / Patrol Feasibility Distribution")
 plt.tight_layout()
 plt.show()
 """
@@ -94,17 +125,8 @@ plt.show()
     code_cell(
         """
 plt.figure(figsize=(8, 5))
-sns.boxplot(data=patrol_df, x="patrol_feasibility", y="elevation_m", order=["Optimal", "Caution", "High Risk"])
-plt.title("Elevation vs Patrol Feasibility")
-plt.tight_layout()
-plt.show()
-"""
-    ),
-    code_cell(
-        """
-plt.figure(figsize=(8, 5))
-sns.scatterplot(data=patrol_df, x="snowfall_cm", y="avalanche_index", hue="patrol_feasibility", alpha=0.65)
-plt.title("Snowfall vs Avalanche Index by Feasibility")
+sns.boxplot(data=patrol_df, x="patrol_feasibility", y="highpoint_metres", order=["Optimal", "Caution", "High Risk"])
+plt.title("Highpoint Elevation (m) vs Feasibility")
 plt.tight_layout()
 plt.show()
 """
@@ -113,7 +135,7 @@ plt.show()
         """
 plt.figure(figsize=(8, 5))
 sns.countplot(data=weapons_df, x="service_status", order=["Operational", "Service Due", "Critical Maintenance"])
-plt.title("Weapons & Inventory Service Status Distribution")
+plt.title("AI4I Equipment Service Status Distribution")
 plt.tight_layout()
 plt.show()
 """
@@ -121,44 +143,40 @@ plt.show()
     code_cell(
         """
 plt.figure(figsize=(8, 5))
-sns.boxplot(data=weapons_df, x="service_status", y="barrel_wear_pct", order=["Operational", "Service Due", "Critical Maintenance"])
-plt.title("Barrel Wear Percentage vs Service Status")
+sns.boxplot(data=weapons_df, x="service_status", y="Tool wear [min]", order=["Operational", "Service Due", "Critical Maintenance"])
+plt.title("Component Wear (min) vs Service Status")
 plt.tight_layout()
 plt.show()
 """
     ),
-    # 6. Normalize & Clean
     code_cell(
         """
-patrol_num_cols = [
-    "elevation_m", "slope_deg", "temp_c", "wind_kmh",
-    "snowfall_cm", "visibility_km", "avalanche_index", "distance_km"
-]
-patrol_cat_cols = ["sector", "terrain_type"]
+patrol_num_cols = ["year", "highpoint_metres", "height_metres", "members", "hired_staff"]
+patrol_cat_cols = ["season", "oxygen_used"]
 
 for col in patrol_num_cols:
     patrol_df[col] = pd.to_numeric(patrol_df[col], errors="coerce")
 for col in patrol_cat_cols:
     patrol_df[col] = patrol_df[col].astype("object")
-patrol_df["patrol_feasibility"] = patrol_df["patrol_feasibility"].astype("object")
 """
     ),
     code_cell(
         """
 weapons_num_cols = [
-    "altitude_m", "ambient_temp_c", "rounds_fired", "days_since_service",
-    "barrel_wear_pct", "cold_battery_health_pct", "moisture_exposure_hrs"
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
 ]
-weapons_cat_cols = ["sector", "weapon_system", "category"]
+weapons_cat_cols = ["Type"]
 
 for col in weapons_num_cols:
     weapons_df[col] = pd.to_numeric(weapons_df[col], errors="coerce")
 for col in weapons_cat_cols:
     weapons_df[col] = weapons_df[col].astype("object")
-weapons_df["service_status"] = weapons_df["service_status"].astype("object")
 """
     ),
-    # 7. Patrol ML Pipeline
     code_cell(
         """
 X_patrol = patrol_df[patrol_num_cols + patrol_cat_cols]
@@ -223,12 +241,11 @@ print(classification_report(yp_test, yp_pred, target_names=le_patrol.classes_))
 plt.figure(figsize=(6, 4))
 cm_patrol = confusion_matrix(yp_test, yp_pred)
 sns.heatmap(cm_patrol, annot=True, fmt="d", cmap="Blues", xticklabels=le_patrol.classes_, yticklabels=le_patrol.classes_)
-plt.title(f"Patrol Feasibility Confusion Matrix ({best_patrol_name})")
+plt.title(f"Himalayan Patrol Feasibility Confusion Matrix ({best_patrol_name})")
 plt.tight_layout()
 plt.show()
 """
     ),
-    # 8. Weapons Service Prediction ML Pipeline
     code_cell(
         """
 X_weapons = weapons_df[weapons_num_cols + weapons_cat_cols]
@@ -283,7 +300,7 @@ for name, clf in weapons_candidates.items():
     code_cell(
         """
 yw_pred = best_weapons_pipe.predict(Xw_test)
-print("Best Weapons Model:", best_weapons_name)
+print("Best Weapons/Equipment Model:", best_weapons_name)
 print(classification_report(yw_test, yw_pred, target_names=le_weapons.classes_))
 """
     ),
@@ -292,20 +309,19 @@ print(classification_report(yw_test, yw_pred, target_names=le_weapons.classes_))
 plt.figure(figsize=(6, 4))
 cm_weapons = confusion_matrix(yw_test, yw_pred)
 sns.heatmap(cm_weapons, annot=True, fmt="d", cmap="Oranges", xticklabels=le_weapons.classes_, yticklabels=le_weapons.classes_)
-plt.title(f"Weapons Service Confusion Matrix ({best_weapons_name})")
+plt.title(f"Equipment Service Confusion Matrix ({best_weapons_name})")
 plt.tight_layout()
 plt.show()
 """
     ),
-    # 9. Export cleaned CSVs and pickle bundle
     code_cell(
         """
-patrol_clean = patrol_df.copy()
+patrol_clean = patrol_df[patrol_num_cols + patrol_cat_cols + ["peak_name", "termination_reason", "patrol_feasibility"]].copy()
 for col in patrol_num_cols:
     patrol_clean[col] = patrol_clean[col].fillna(patrol_clean[col].median())
 patrol_clean.to_csv("cleaned_patrol_routes.csv", index=False)
 
-weapons_clean = weapons_df.copy()
+weapons_clean = weapons_df[["UDI", "Product ID"] + weapons_num_cols + weapons_cat_cols + ["Machine failure", "service_status"]].copy()
 for col in weapons_num_cols:
     weapons_clean[col] = weapons_clean[col].fillna(weapons_clean[col].median())
 weapons_clean.to_csv("cleaned_weapons_inventory.csv", index=False)
@@ -338,15 +354,8 @@ print("Saved yodavi_models.pkl, cleaned_patrol_routes.csv, cleaned_weapons_inven
 notebook = {
     "cells": cells,
     "metadata": {
-        "kernelspec": {
-            "display_name": "Python 3",
-            "language": "python",
-            "name": "python3",
-        },
-        "language_info": {
-            "name": "python",
-            "version": "3.10",
-        },
+        "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
+        "language_info": {"name": "python", "version": "3.10"},
     },
     "nbformat": 4,
     "nbformat_minor": 5,

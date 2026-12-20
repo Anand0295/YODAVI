@@ -51,6 +51,7 @@ BASE_DIR = Path(__file__).resolve().parent
 MODEL_BUNDLE_PATH = BASE_DIR / "yodavi_models.pkl"
 PATROL_CSV = BASE_DIR / "cleaned_patrol_routes.csv"
 WEAPONS_CSV = BASE_DIR / "cleaned_weapons_inventory.csv"
+HIAVAL_CSV = BASE_DIR / "data" / "hiaval_avalanches.csv"
 
 st.set_page_config(
     page_title="YODAVI | IND-TAC-C2 Himalayan Surveillance",
@@ -125,11 +126,8 @@ def _train_fallback_bundle() -> dict:
     patrol_df = pd.read_csv(PATROL_CSV)
     weapons_df = pd.read_csv(WEAPONS_CSV)
 
-    p_num = [
-        "elevation_m", "slope_deg", "temp_c", "wind_kmh",
-        "snowfall_cm", "visibility_km", "avalanche_index", "distance_km",
-    ]
-    p_cat = ["sector", "terrain_type"]
+    p_num = ["year", "highpoint_metres", "height_metres", "members", "hired_staff"]
+    p_cat = ["season", "oxygen_used"]
     le_p = LabelEncoder()
     y_p = le_p.fit_transform(patrol_df["patrol_feasibility"])
     p_prep = ColumnTransformer(
@@ -142,10 +140,13 @@ def _train_fallback_bundle() -> dict:
     p_pipe.fit(patrol_df[p_num + p_cat], y_p)
 
     w_num = [
-        "altitude_m", "ambient_temp_c", "rounds_fired", "days_since_service",
-        "barrel_wear_pct", "cold_battery_health_pct", "moisture_exposure_hrs",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]",
     ]
-    w_cat = ["sector", "weapon_system", "category"]
+    w_cat = ["Type"]
     le_w = LabelEncoder()
     y_w = le_w.fit_transform(weapons_df["service_status"])
     w_prep = ColumnTransformer(
@@ -177,6 +178,7 @@ def load_models_and_data():
     init_db()
     patrol_df = pd.read_csv(PATROL_CSV)
     weapons_df = pd.read_csv(WEAPONS_CSV)
+    hiaval_df = pd.read_csv(HIAVAL_CSV) if HIAVAL_CSV.exists() else pd.DataFrame()
     bundle = None
     try:
         with open(MODEL_BUNDLE_PATH, "rb") as f:
@@ -188,10 +190,10 @@ def load_models_and_data():
 
     if bundle is None:
         bundle = _train_fallback_bundle()
-    return bundle, patrol_df, weapons_df
+    return bundle, patrol_df, weapons_df, hiaval_df
 
 
-bundle, patrol_df, weapons_df = load_models_and_data()
+bundle, patrol_df, weapons_df, hiaval_df = load_models_and_data()
 
 # Sidebar Command Controls
 with st.sidebar:
@@ -227,8 +229,7 @@ st.markdown(
 )
 
 # Top Theatre KPIs
-sector_weapons = weapons_df[weapons_df["sector"] == active_sector]
-critical_assets = int((sector_weapons["service_status"] == "Critical Maintenance").sum())
+critical_assets = int((weapons_df["service_status"] == "Critical Maintenance").sum())
 sector_info = HIMALAYAN_SECTORS[active_sector]
 alert_sensors = sum(1 for s in sector_info["sensors"] if s["status"] == "ALERT")
 
@@ -487,11 +488,13 @@ with tab_patrol:
         with st.container(border=True):
             origin_idx = st.selectbox("Origin Post", range(len(fob_names)), format_func=lambda i: fob_names[i], index=0)
             dest_idx = st.selectbox("Destination Post", range(len(fob_names)), format_func=lambda i: fob_names[i], index=min(1, len(fob_names) - 1))
-            terrain_type = st.selectbox("Dominant Terrain", ["Alpine Ridge", "Glacier", "Mountain Pass", "Scree Slope", "River Valley"])
+            patrol_season = st.selectbox("Operational Season", ["Spring", "Autumn", "Winter", "Summer"])
+            patrol_members = st.slider("Patrol Squad Size", 2, 24, 8)
+            patrol_support = st.slider("Support / Sherpa Personnel", 0, 12, 2)
+            oxygen_used = st.selectbox("Supplemental Oxygen Equipped", ["True", "False"])
             temp_c = st.slider("Ambient Temperature (C)", -38.0, 15.0, -14.0, 0.5)
             wind_kmh = st.slider("Ridge Wind Speed (km/h)", 5.0, 100.0, 32.0, 1.0)
             snowfall_cm = st.slider("24h Snowfall Accumulation (cm)", 0.0, 60.0, 12.0, 1.0)
-            visibility_km = st.slider("Visibility (km)", 0.2, 20.0, 6.5, 0.5)
             avalanche_idx = st.slider("Avalanche Risk Index", 0.05, 1.0, 0.34, 0.02)
 
             predict_patrol_btn = st.button("Compute Optimal Patrol Corridor", type="primary", use_container_width=True)
@@ -518,20 +521,16 @@ with tab_patrol:
                 else:
                     corridor = st.session_state["last_patrol_result"]
 
-                slope_est = round(min(58.0, max(6.0, corridor["elev_gain_m"] / max(1.0, corridor["total_km"] * 12.0))), 1)
                 ml_row = pd.DataFrame(
                     [
                         {
-                            "elevation_m": corridor["avg_elev_m"],
-                            "slope_deg": slope_est,
-                            "temp_c": temp_c,
-                            "wind_kmh": wind_kmh,
-                            "snowfall_cm": snowfall_cm,
-                            "visibility_km": visibility_km,
-                            "avalanche_index": avalanche_idx,
-                            "distance_km": corridor["total_km"],
-                            "sector": active_sector,
-                            "terrain_type": terrain_type,
+                            "year": 2026,
+                            "highpoint_metres": corridor["avg_elev_m"],
+                            "height_metres": corridor["max_elev_m"],
+                            "members": patrol_members,
+                            "hired_staff": patrol_support,
+                            "season": patrol_season,
+                            "oxygen_used": oxygen_used,
                         }
                     ]
                 )
@@ -578,6 +577,9 @@ with tab_patrol:
                     show_radar=False,
                 )
                 components.html(patrol_map._repr_html_(), height=340)
+                if not hiaval_df.empty:
+                    with st.expander("High Mountain Asia Historical Avalanche Reference (HiAVALDB)"):
+                        st.dataframe(hiaval_df.head(15), use_container_width=True, hide_index=True)
             else:
                 st.info("Configure Himalayan weather parameters and click Compute Optimal Patrol Corridor.")
 
@@ -595,15 +597,15 @@ with tab_armory:
                 ["Operational", "Service Due", "Critical Maintenance"],
                 default=["Operational", "Service Due", "Critical Maintenance"],
             )
-            filtered_inv = sector_weapons[sector_weapons["service_status"].isin(status_filter)]
-            st.dataframe(filtered_inv.head(40), use_container_width=True, hide_index=True)
+            filtered_inv = weapons_df[weapons_df["service_status"].isin(status_filter)]
+            st.dataframe(filtered_inv.head(50), use_container_width=True, hide_index=True)
 
             fig_inv = px.histogram(
-                sector_weapons,
-                x="category",
+                weapons_df,
+                x="Type",
                 color="service_status",
                 barmode="group",
-                title=f"Armory Readiness Breakdown — {active_sector}",
+                title="Armory & Equipment Readiness Breakdown (UCI AI4I Telemetry)",
                 template="plotly_dark",
                 color_discrete_map={
                     "Operational": "#10B981",
@@ -617,30 +619,23 @@ with tab_armory:
     with inv_c2:
         with st.container(border=True):
             st.markdown("**Predictive Maintenance & Service Risk Estimator**")
-            w_sys = st.selectbox("Weapon / Equipment System", sorted(weapons_df["weapon_system"].unique()))
-            w_cat = weapons_df[weapons_df["weapon_system"] == w_sys]["category"].iloc[0]
-            w_alt = st.slider("Deployment Altitude (m)", 2800, 6200, int(sector_info["base_elev_m"]), 50)
-            w_temp = st.slider("Operating Temp (C)", -36.0, 16.0, -15.0, 0.5)
-            w_rounds = st.number_input("Cumulative Rounds / Cycles", min_value=0, max_value=15000, value=2400, step=100)
-            w_days = st.slider("Days Since Last Overhaul", 1, 240, 85)
-            w_wear = st.slider("Barrel / Component Wear (%)", 1.0, 99.0, 42.0, 1.0)
-            w_batt = st.slider("Cold-Weather Battery Health (%)", 15.0, 100.0, 68.0, 1.0)
-            w_moist = st.slider("Moisture / Snow Exposure (hrs)", 0.0, 320.0, 75.0, 5.0)
+            w_type = st.selectbox("Equipment Tier (L: Light Arms, M: Medium Optics/UAV, H: Heavy Ordnance)", ["L", "M", "H"])
+            w_air_temp = st.slider("Ambient Air Temperature (K)", 250.0, 315.0, 298.0, 0.5)
+            w_proc_temp = st.slider("Barrel / Core Operating Temp (K)", 260.0, 325.0, 309.0, 0.5)
+            w_rpm = st.slider("Cycling / Rotor Speed (rpm)", 1100, 2900, 1500, 25)
+            w_torque = st.slider("Mechanical Torque / Recoil Load (Nm)", 3.0, 80.0, 42.0, 1.0)
+            w_wear = st.slider("Cumulative Component Wear (min)", 0, 260, 110, 5)
 
             if st.button("Predict Service Readiness", type="primary", use_container_width=True):
                 w_row = pd.DataFrame(
                     [
                         {
-                            "altitude_m": w_alt,
-                            "ambient_temp_c": w_temp,
-                            "rounds_fired": w_rounds,
-                            "days_since_service": w_days,
-                            "barrel_wear_pct": w_wear,
-                            "cold_battery_health_pct": w_batt,
-                            "moisture_exposure_hrs": w_moist,
-                            "sector": active_sector,
-                            "weapon_system": w_sys,
-                            "category": w_cat,
+                            "Air temperature [K]": w_air_temp,
+                            "Process temperature [K]": w_proc_temp,
+                            "Rotational speed [rpm]": w_rpm,
+                            "Torque [Nm]": w_torque,
+                            "Tool wear [min]": w_wear,
+                            "Type": w_type,
                         }
                     ]
                 )
@@ -655,10 +650,10 @@ with tab_armory:
                         "HIGH",
                         "ARMORY_MAINTENANCE",
                         active_sector,
-                        f"Critical Service Predicted: {w_sys}",
-                        f"Wear {w_wear}%, Battery {w_batt}%, {w_days} days since overhaul at {w_alt} m.",
+                        f"Critical Service Predicted: Tier-{w_type} System",
+                        f"Wear {w_wear} min, Torque {w_torque} Nm, Core Temp {w_proc_temp} K.",
                     )
-                    st.toast(f"Maintenance Alert logged for {w_sys}")
+                    st.toast(f"Maintenance Alert logged for Tier-{w_type} asset")
                 elif w_pred_label == "Service Due":
                     st.warning(f"Predicted Status: {w_pred_label} ({w_prob_map.get(w_pred_label, 0)}%)")
                 else:
@@ -667,7 +662,7 @@ with tab_armory:
         with st.container(border=True):
             st.markdown("**Log Armory Service Record**")
             with st.form("service_log_form"):
-                s_asset = st.selectbox("Asset ID", filtered_inv["asset_id"].head(25).tolist() if not filtered_inv.empty else ["IND-ARM-1000"])
+                s_asset = st.selectbox("Asset Product ID", filtered_inv["Product ID"].head(25).tolist() if not filtered_inv.empty else ["M14860"])
                 s_action = st.selectbox("Maintenance Action", ["Barrel Inspection & Bore-Sight", "Cold-Weather Battery Swap", "Thermal Calibration", "Full Field Overhaul"])
                 s_tech = st.text_input("Armorer / Technician", value="Hav. K. Singh (EME)")
                 s_notes = st.text_input("Service Notes", value="Zeroing verified at 4,300 m; seals greased.")
