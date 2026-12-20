@@ -49,4 +49,4 @@ Together, these components provide an end-to-end, cloud-ready defense intelligen
 
 ## Live App
 
-- Streamlit Community Cloud: [https://share.streamlit.io/deploy?repository=Anand0295/YODAVI&branch=main&mainModule=app.py](https://share.streamlit.io/deploy?repository=Anand0295/YODAVI&branch=main&mainModule=app.py)
+- Streamlit Community Cloud: [https://anand0295-yodavi-app-wykxsn.streamlit.app/](https://anand0295-yodavi-app-wykxsn.streamlit.app/)

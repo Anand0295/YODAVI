@@ -178,7 +178,10 @@ def load_models_and_data():
     init_db()
     patrol_df = pd.read_csv(PATROL_CSV)
     weapons_df = pd.read_csv(WEAPONS_CSV)
-    hiaval_df = pd.read_csv(HIAVAL_CSV) if HIAVAL_CSV.exists() else pd.DataFrame()
+    try:
+        hiaval_df = pd.read_csv(HIAVAL_CSV, encoding="utf-8", encoding_errors="replace") if HIAVAL_CSV.exists() else pd.DataFrame()
+    except Exception:
+        hiaval_df = pd.read_csv(HIAVAL_CSV, encoding="latin-1") if HIAVAL_CSV.exists() else pd.DataFrame()
     bundle = None
     try:
         with open(MODEL_BUNDLE_PATH, "rb") as f:
